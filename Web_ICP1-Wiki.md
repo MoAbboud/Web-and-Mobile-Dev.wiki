@@ -4,5 +4,5 @@ This wiki will be the preview board for ICP1, I will move step by step along the
 
 1. Github and Webstorm have been installed on my local machine:
 
-
+![Github and Webstorm Installed.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/1.%20Github%20and%20webstorm%20installed.png)
 
