@@ -4,55 +4,72 @@ This wiki will be the preview board for ICP1, I will move step by step along the
 
 1. GitHub and WebStorm have been installed on my local machine:
 
+
 ![GitHub and WebStorm Installed.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/1.%20Github%20and%20webstorm%20installed.png)
 
 ![WebStorm application](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/1.1%20Webstorm%20Installed.png)
 
+
 2. GitHub account created. Username: MoAbboud.
+
 
 3. Repository created first in remote GitHub.
 
+
 ![Repo Created on Remote](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/2.%20Repo%20Created%20(browser).png)
+
 
 4. Successfully cloned to local GitHub then added Documentation and Source Folder to local GitHub folder.
 
+
 ![Clone to local](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/2.1%20Repo%20Created%20(local).png)
+
 
 5. Placed the screenshots in the Documentation folder.
 
+
 ![Placed screenshots in documentation.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/2.2%20first%20screenshots%20to%20remote.png)
+
 
 6. Added first set of screenshots to the documentation folder and checked on GitHub application to make sure that they are ready to be committed.
 
+
 ![Ready to commit to remote.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/2.2%20Repo%20commit%20to%20remote.png)
 
+
 7. Successfully committing folder and screenshots to remote repository.
+
 
 ![Repo Page after commit.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/2.3%20Repo%20commit%20arrived%20to%20remote.png)
 
 ![Screenshots are now available in documentation page.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/2.4%20screenshots%20on%20remote.png)
 
-Note: You will notice that although the source folder has been added to the local repository, it did not show up in the remote repository because I have not yet added a file inside the source folder.
+
+Note: You will notice that although the source folder has been added to the local repository, it did not show up in the remote repository because I have not yet added a file inside the source folder. Which I will do next.
+
 
 8. Creating an HTML file named: "index.html" and placing it in the source folder inside the local repository.
 
+
 ![Adding index.html to the local source repo.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/3.%20index%20html%20file%20added%20to%20source.png)
+
 
 9. Committing the changes so that the local index.html file can be placed in the remote repository.
 
+
 ![Committing the changes to add index.html.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/3.1%20commiting%20index.html%20changes%20then%20pushed.png)
+
 
 10. Successfully committing the changes and index.html can now be found in the remote repository.
 
+
 ![index.html is now in the remote repo.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/3.2%20index.html%20in%20remote.png)
+
 
 11. Documenting the steps taken so far in the ReadMe.txt file.
 
+
 ![Updating readme.txt](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/4.%20ReadMe%20updated.png)
-
-Note: Before starting to write the wiki page I have had already uploaded all the needed screenshots, therefore the documentation folder contains these files up until this point.
-
-![Screenshots updated](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/4.%20ReadMe%20updated.png)
 
 
 
