@@ -74,7 +74,7 @@ Note: You will notice that although the source folder has been added to the loca
 
 12. Further documentation for the next steps which include creating the branch, making a pull request, creating an issue and describing the pull request, and forking a new repo will be included in the documentation folder
 
-[https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Documentation](Documentation Folder)
+[Documentation Folder](https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Documentation)
 
 
 
