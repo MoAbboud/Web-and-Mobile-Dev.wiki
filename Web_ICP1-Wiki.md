@@ -105,4 +105,56 @@ Note: You will notice that although the source folder has been added to the loca
 ![File now in Main](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/5.9%20Successfully%20added%20testpullrequest.png)
 
 
-18. 
+18. Before I can add an issue I need to create an issue, I modified the index.html file to include some spelling errors.
+
+19. Creating the issue.
+
+
+![Creating the issue.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/6.2%20Creating%20the%20issue.png)
+
+![Issue created](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/6.3%20Created%20the%20issue%20and%20assigned%20to%20user.png)
+
+
+20. I created a new branch TestBranch2 to solve this issue, the index.html looked like this before modification.
+
+
+![Checking the index file in the new branch](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/6.5%20Checking%20the%20error%20in%20the%20new%20branch.png)
+
+
+21. And after correcting the mistakes it will become.
+
+
+![Solved the issue](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/6.7%20editing%20then%20committing%20the%20changes%20in%20the%20new%20branch.png)
+
+
+22. Creating a new pull request to merge the main with the testbranch2 that contains the corrected index.html file. Reviewing the differences between the 2 index.html file of the main and new branch.
+
+
+![Creating pull request and reviewing changes.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/6.8%20Creating%20a%20pull%20request.png)
+
+
+23. Confirming the merge
+
+
+![Confirming the merge.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/6.9%20ready%20to%20merge.png)
+
+
+24. Merge successful, the updated index.html file can now be found in the main branch.
+
+
+![Merge successful.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/6.10%20merge%20complete.png)
+
+
+25. Responding to the issue brought up and then closing it.
+
+
+![Responding and closing the issue.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/6.11%20replying%20to%20issue%20with%20success%20and%20closing.png)
+
+
+26. Forking the Angular repository that is found in the ICP Assignment by click the fork button on the top right corner of the screen.
+
+
+![Forking the Angular Repo.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/7.1%20Forking%20a%20repo%20done.png)
+
+
+27. Another reminder for further detailed documentation for the all the steps that were mentioned will be included in the documentation folder click [here](https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Documentation) to go to the documentation folder.
