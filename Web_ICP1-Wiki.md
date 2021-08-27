@@ -72,6 +72,10 @@ Note: You will notice that although the source folder has been added to the loca
 ![Updating readme.txt](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/4.%20ReadMe%20updated.png)
 
 
+12. Further documentation for the next steps which include creating the branch, making a pull request, creating an issue and describing the pull request, and forking a new repo will be included in the documentation folder
+
+[https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Documentation](Documentation Folder)
+
 
 
 
