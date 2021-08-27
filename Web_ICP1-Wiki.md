@@ -72,8 +72,37 @@ Note: You will notice that although the source folder has been added to the loca
 ![Updating readme.txt](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/4.%20ReadMe%20updated.png)
 
 
-12. Further documentation for the next steps which include creating the branch, making a pull request, creating an issue and describing the pull request, and forking a new repo will be included in the documentation folder click [here](https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Documentation) to go to the documentation folder.
+12. Further detailed documentation for the next steps which include creating the branch, making a pull request, creating an issue and describing the pull request, and forking a new repo will be included in the documentation folder click [here](https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Documentation) to go to the documentation folder.
 
 
+13. Creating a new branch.
 
 
+![Creating the branch](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/5.1%20adding%20new%20branch.png)
+
+
+14. Adding a new file TestPullRequest in the new branch in order to have a difference to merge.
+
+
+![Adding a new file in the branch](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/5.3%20adding%20new%20txt%20file%20in%20testbranch%20to%20test%20pull%20request.png)
+
+
+15. Checking the difference between the 2 branches to confirm the merge.
+
+
+![Checking the difference](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/5.5%20Comparing%20the%202%20branches%20to%20find%20differences.png)
+
+
+16. Confirming the merge and successfully merging the 2 branches.
+
+
+![Confirming the merge.](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/5.9%20Completed%20pull%20request.png)
+
+
+17. TestPullRequest file can now be find the main branch.
+
+
+![File now in Main](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/5.9%20Successfully%20added%20testpullrequest.png)
+
+
+18. 
