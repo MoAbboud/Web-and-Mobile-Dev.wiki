@@ -1,4 +1,4 @@
-### ICP2 Wiki
+# ICP2 Wiki
 
 This weeks ICP2 assignment contains 3 parts:
 1. An HTML page.
