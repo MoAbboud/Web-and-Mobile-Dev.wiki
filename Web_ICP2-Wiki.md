@@ -36,6 +36,8 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 > The bottom right div contains the video for the 100 different dog breeds and their names. The YouTube video can be played, paused, muted, lower and increase volume, etc.
 
+**Using the float attribute and providing the appropriate width percentage for the left div and right div I was able to align 2 divs next to each other. Therefore all 4 divs form a block shaped page.**
+
 # Code:
 ## Head:
 
@@ -48,8 +50,6 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 - I used article because it can stand alone without the whole document. It contains very general information that I believe is sufficient to prove the point.
 
 ![leftdiv](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskTopLeftdiv.png)
-
-**Using the float attribute and providing the appropriate width percentage for the div I was able to align 2 divs next to each other.**
 
 - The images are not clickable, they are just for display.
 
