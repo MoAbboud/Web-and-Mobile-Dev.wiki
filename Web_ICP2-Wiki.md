@@ -49,13 +49,23 @@ I used article because it can stand alone without the whole document. It contain
 
 ![leftdiv](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskTopLeftdiv.png)
 
+- The images are not clickable, they are just for display.
+
 ![leftdivcss](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskCSSleftdiv.png)
 
 ### Top right div:
 
 ![topright1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskToprightdiv1.png)
 
+The first part of the top right div represents a basic paragraph elements to list the benefits of dogs on human health. I used the b (bold) element to emphasize the main points of the ordered list.
+
 ![topright2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskToprightdiv2.png)
+
+- The second part of the top right div, contains information about some breeds of dogs.
+- The images are clickable and they will redirect you to a new tab with the Wikipedia page of the selected dog breed.
+- The images are placed in spam elements to make sure they are inline.
+- Under the p element in the middle of the screenshot, I placed a span element inside a div element. The reason being that without the div element the span elements would over lap with the bottom span elements.
+- As a result, I wanted to demonstrate the difference between using the p element and the span element when displaying words either block or in line. (as seen in the first screen shot where the first 4 dog breeds are block elements and the second 4 dog breeds are in line elements.)
 
 ![toprightcss](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskCSSrightdiv.png)
 
