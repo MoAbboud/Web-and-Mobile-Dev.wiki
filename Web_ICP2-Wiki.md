@@ -85,6 +85,32 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 **I used the google document that was downloaded from Canvas. Click [here](https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Source/ICP-2/GoogleTask) to access the google document in my GitHub repo.**
 
+## Google taskbar(Notification and Profile Image):
+
+# Display:
+
+![Google Taskbar](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskNotificationandProfile.png)
+
+# Code & CSS:
+
+![GoogleTaskBarHTML](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTaskBarCode.png)
+
+![GoogleTaskbarCSS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskProfileCSS.png)
+
+## Google Tab Suggestions:
+
+# Display:
+
+![TabSuggest](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTabSuggestDisplay.png)
+
+# Code & CSS:
+
+![TabSuggestCode](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTabSuggestCode.png)
+
+![TabSuggestCSS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTabsCSS1.png)
+
+![TabSuggestCSS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTabsCSS2.png)
+
 
 ***
 
