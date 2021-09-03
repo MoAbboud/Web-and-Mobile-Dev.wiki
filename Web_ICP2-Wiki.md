@@ -29,8 +29,11 @@ I split up the document into 4 sections. The top left, top right, bottom left, a
 
 > The top right: is a div container, and it contains another div element that contains a header and an ordered list to describe the benefits of dogs on human health. Then it is followed by a header, paragraph, then span elements to make sure that the dog pictures stay on the same line. The dog pictures are clickable and it will redirect you to a new tab with the wiki page for the dog breed.
 
-> The bottom left div and bottom right div are placed in a div so that they wont overlap with the top 2 divs and make sure that they stay at the bottom.
-The bottom left div contains some information about
+The bottom left div and bottom right div are placed in a div so that they wont overlap with the top 2 divs and make sure that they stay at the bottom.
+
+> The bottom left div contains some information about the video.
+
+> The bottom right div contains the video for the 100 different dog breeds and their names.
  
 
 ***
