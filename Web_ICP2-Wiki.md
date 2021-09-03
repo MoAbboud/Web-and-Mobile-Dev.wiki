@@ -37,13 +37,13 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 > The bottom right div contains the video for the 100 different dog breeds and their names. The YouTube video can be played, paused, muted, lower and increase volume, etc.
 
 # Code:
-### Head
+## Head
 
 ![headfield](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskHead.png)
 
 - Contains the stylesheet reference and the title of the page.
 
-### Top left article:
+## Top left article:
  
 - I used article because it can stand alone without the whole document. It contains very general information that I believe is sufficient to prove the point.
 
@@ -53,7 +53,7 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 ![leftdivcss](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskCSSleftdiv.png)
 
-### Top right div:
+## Top right div:
 
 ![topright1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskToprightdiv1.png)
 
@@ -69,7 +69,7 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 ![toprightcss](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskCSSrightdiv.png)
 
-### Bottom div:
+## Bottom div:
 
 ![bottomdiv](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskbottomdiv.png)
 
