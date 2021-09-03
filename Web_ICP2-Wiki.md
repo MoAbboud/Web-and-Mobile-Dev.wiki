@@ -136,12 +136,23 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 ![GridDisplay](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/CSSTaskGridDisplay.png)
 
+- Similar to the 2nd part of the ICP2, I used a grid and specified that all columns and rows will be 70x70.
+- The grid center-aligned in the middle of the page.
+- 9 colors were used.
+
 ## Code:
 
 ![CSSCode](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/CSSTaskCode.png)
+
+- I alternated the div and span elements. They both served the same purpose so there wasn't any difference between the two in this case.
 
 ## CSS Code:
 
 ![CSS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/CSSTaskCSS1.png)
 
 ![CSS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/CSSTaskCSS2.png)
+
+
+1. grid-container: The container element is built through CSS by adding a class attribute to a div. Using the display attribute we specify what type of grid we want which is an in-line grid. The grid template columns and rows specify how many columns and rows you want respectively while reference the size of the column and row. The grid gap attribute specifies how wide or narrow the distance between the columns and rows. Finally, using the top, left, and transform attributes, I was able to place the grid in the center of the page.
+2. grid-container -> div: I specified the size of the div inside of the grid-container and gave the div a border to make it look better and closer to the google tab suggestion feature.
+3. The rest of the CSS class references are used to specify the color of the grid boxes.
