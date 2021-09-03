@@ -14,8 +14,8 @@ in my GitHub repo.
 I will be going along each part along the requirements that were presented in the assignment plan.
 
 My HTML document includes: 
-* In-Block elements: "<ol>, <il>, <li>, <p>, <hr>, <div>, <article>, and <footer>."
-* Inline elements: "<a>, <b>, <br>, <img>, <i>, <iframe> and <span>."
+* In-Block elements: ol, il, li, p, hr, div, article, and footer.
+* Inline elements: a, b, br, img, i, iframe and span.
 
 ![First Page](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HTMLTask1.png)
 
