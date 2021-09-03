@@ -87,3 +87,17 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 ***
 
 **I created another index.html page for the CSS Task. Click [here](https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Source/ICP-2/CSSTask) to access the CSS Task in my GitHub repo.**
+
+## Display:
+
+![GridDisplay](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/CSSTaskGridDisplay.png)
+
+## Code:
+
+![CSSCode](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/CSSTaskCode.png)
+
+## CSSCode:
+
+![CSS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/CSSTaskCSS1.png)
+
+![CSS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/CSSTaskCSS2.png)
