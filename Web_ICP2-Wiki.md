@@ -37,7 +37,7 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 > The bottom right div contains the video for the 100 different dog breeds and their names. The YouTube video can be played, paused, muted, lower and increase volume, etc.
 
 # Code:
-## Head
+## Head:
 
 ![headfield](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskHead.png)
 
