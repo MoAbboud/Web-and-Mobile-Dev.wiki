@@ -17,6 +17,8 @@ My HTML document includes:
 * In-Block elements: ol, il, li, p, hr, div, article, and footer.
 * Inline elements: a, b, br, img, i, iframe and span.
 
+# Design:
+
 ![First Page](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HTMLTask1.png)
 
 ![Second page](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HTMLTask2.png)
@@ -34,6 +36,8 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 > The bottom left div contains some information about the video.
 
 > The bottom right div contains the video for the 100 different dog breeds and their names.
+
+# Code:
  
 
 ***
