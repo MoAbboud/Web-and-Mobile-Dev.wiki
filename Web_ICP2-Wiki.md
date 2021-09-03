@@ -23,7 +23,6 @@ My HTML document includes:
 
 ![Second page](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HTMLTask2.png)
 
-The YouTube video can be played, paused, muted, lower and increase volume, etc.
 
 I split up the document into 4 sections. The top left, top right, bottom left, and bottom right.
 
@@ -35,10 +34,34 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 > The bottom left div contains some information about the video.
 
-> The bottom right div contains the video for the 100 different dog breeds and their names.
+> The bottom right div contains the video for the 100 different dog breeds and their names. The YouTube video can be played, paused, muted, lower and increase volume, etc.
 
 # Code:
+### Head
+
+Contains the stylesheet reference and the title of the page.
+
+### Top left article:
  
+I used article because it can stand alone without the whole document. It contains very general information that I believe is sufficient to prove the point.
+
+![leftdiv](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskTopLeftdiv.png)
+
+![leftdivcss](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskCSSleftdiv.png)
+
+### Top right div:
+
+![topright1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskToprightdiv1.png)
+
+![topright2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskToprightdiv2.png)
+
+![toprightcss](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskCSSrightdiv.png)
+
+### Bottom div:
+
+![bottomdiv](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskbottomdiv.png)
+
+![bottomrightcss](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskCSSbotdiv.png)
 
 ***
 
