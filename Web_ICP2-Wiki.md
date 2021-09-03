@@ -75,6 +75,8 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 - The bottom right div contains the iframe element that displays the youtube video referenced. Using iframe made it very simple to reference the video and allows the video to be played in the page with the keys to play, pause, control the volume of the video, and more.
 
+**I was not able to find an appropriate solution to use video tags to reference a youtube video, Iframe was the best solution and it matched with the requirement to include a video with its controls.**
+
 - The bottom left div contains some information about the video to the left. 
 
 ![bottomrightcss](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskCSSbotdiv.png)
@@ -96,7 +98,7 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 ![CSSCode](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/CSSTaskCode.png)
 
-## CSSCode:
+## CSS Code:
 
 ![CSS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/CSSTaskCSS1.png)
 
