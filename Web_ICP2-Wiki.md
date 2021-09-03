@@ -91,18 +91,18 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 ![Google Taskbar](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskNotificationandProfile.png)
 
-> The display is straight forward, I added a notification bell icon and a profile image.
+- The display is straight forward, I added a notification bell icon and a profile image.
 
 ###  Code & CSS:
 
 ![GoogleTaskBarHTML](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTaskBarCode.png)
 
-> I removed the sign in button and added a reference to the profile image in the ordered list.
-> I also added the notification icon reference to the ordered list before the profile image.
+- I removed the sign in button and added a reference to the profile image in the ordered list.
+- I also added the notification icon reference to the ordered list before the profile image.
 
 ![GoogleTaskbarCSS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskProfileCSS.png)
 
-> Through CSS I resized the image and gave the border a radius to make the profile image placed in a round container to make it very similar to the official google profile display page.
+- Through CSS I resized the image and gave the border a radius to make the profile image placed in a round container to make it very similar to the official google profile display page.
 
 ## Google Tab Suggestions:
 
@@ -110,13 +110,13 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 ![TabSuggest](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTabSuggestDisplay.png)
 
-> I created a grid as a placeholder for the images, to make it look organized and easily be able to design the tabs as I like.
+- I created a grid as a placeholder for the images, to make it look organized and easily be able to design the tabs as I like.
 
 ### Code & CSS:
 
 ![TabSuggestCode](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTabSuggestCode.png)
 
-> The grid is mainly designed through CSS but the HTML code represents a set of div elements that will be used as containers for the images. Inside the div elements, there is an an image element nested inside an anchor element which is used to make the images clickable and will redirect a user to another page in a new tab.
+- The grid is mainly designed through CSS but the HTML code represents a set of div elements that will be used as containers for the images. Inside the div elements, there is an an image element nested inside an anchor element which is used to make the images clickable and will redirect a user to another page in a new tab.
 
 ![TabSuggestCSS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTabsCSS1.png)
 
