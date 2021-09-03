@@ -8,8 +8,8 @@ This weeks ICP2 assignment contains 3 parts:
 
 ***
 
-1. I created an index.html page. Click [here](https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Source/ICP-2/HTMLTask) to access the HTML task
-in my GitHub repo.
+**I created an index.html page. Click [here](https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Source/ICP-2/HTMLTask) to access the HTML task**
+**in my GitHub repo.**
 
 I will be going along each part along the requirements that were presented in the assignment plan.
 
@@ -81,9 +81,9 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 ***
 
-2. I used the google document that was downloaded from Canvas. Click [here](https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Source/ICP-2/GoogleTask) to access the google document in my GitHub repo.
+**I used the google document that was downloaded from Canvas. Click [here](https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Source/ICP-2/GoogleTask) to access the google document in my GitHub repo.**
 
 
 ***
 
-3. I created another index.html page for the CSS Task. Click [here](https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Source/ICP-2/CSSTask) to access the CSS Task in my GitHub repo.
+**I created another index.html page for the CSS Task. Click [here](https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Source/ICP-2/CSSTask) to access the CSS Task in my GitHub repo.**
