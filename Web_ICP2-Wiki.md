@@ -24,7 +24,7 @@ My HTML document includes:
 ![Second page](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HTMLTask2.png)
 
 
-I split up the document into 4 sections. The top left, top right, bottom left, and bottom right.
+- I split up the document into 4 sections. The top left, top right, bottom left, and bottom right.
 
 > The top left: is an article and contains 2 headers, an ordered list which contains a few details about why dogs are so great, and an unordered list that contains images of dogs, these images are not clickable.
 
@@ -41,11 +41,11 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 ![headfield](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskHead.png)
 
-Contains the stylesheet reference and the title of the page.
+- Contains the stylesheet reference and the title of the page.
 
 ### Top left article:
  
-I used article because it can stand alone without the whole document. It contains very general information that I believe is sufficient to prove the point.
+- I used article because it can stand alone without the whole document. It contains very general information that I believe is sufficient to prove the point.
 
 ![leftdiv](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskTopLeftdiv.png)
 
@@ -57,7 +57,7 @@ I used article because it can stand alone without the whole document. It contain
 
 ![topright1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskToprightdiv1.png)
 
-The first part of the top right div represents a basic paragraph elements to list the benefits of dogs on human health. I used the b (bold) element to emphasize the main points of the ordered list.
+- The first part of the top right div represents a basic paragraph elements to list the benefits of dogs on human health. I used the b (bold) element to emphasize the main points of the ordered list.
 
 ![topright2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskToprightdiv2.png)
 
@@ -72,6 +72,10 @@ The first part of the top right div represents a basic paragraph elements to lis
 ### Bottom div:
 
 ![bottomdiv](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskbottomdiv.png)
+
+- The bottom right div contains the iframe element that displays the youtube video referenced. Using iframe made it very simple to reference the video and allows the video to be played in the page with the keys to play, pause, control the volume of the video, and more.
+
+- The bottom left div contains some information about the video to the left. 
 
 ![bottomrightcss](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskCSSbotdiv.png)
 
