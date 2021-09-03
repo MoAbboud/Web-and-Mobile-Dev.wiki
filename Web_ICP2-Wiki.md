@@ -87,11 +87,11 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 ## Google taskbar(Notification and Profile Image):
 
-# Display:
+###  Display:
 
 ![Google Taskbar](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskNotificationandProfile.png)
 
-# Code & CSS:
+###  Code & CSS:
 
 ![GoogleTaskBarHTML](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTaskBarCode.png)
 
@@ -99,11 +99,11 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 ## Google Tab Suggestions:
 
-# Display:
+###  Display:
 
 ![TabSuggest](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTabSuggestDisplay.png)
 
-# Code & CSS:
+### Code & CSS:
 
 ![TabSuggestCode](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTabSuggestCode.png)
 
