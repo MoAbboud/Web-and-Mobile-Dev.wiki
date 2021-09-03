@@ -39,6 +39,8 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 # Code:
 ### Head
 
+![headfield](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskHead.png)
+
 Contains the stylesheet reference and the title of the page.
 
 ### Top left article:
