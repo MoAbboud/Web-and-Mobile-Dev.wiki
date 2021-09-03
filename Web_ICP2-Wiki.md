@@ -49,6 +49,8 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 ![leftdiv](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskTopLeftdiv.png)
 
+**Using the float attribute and providing the appropriate width percentage for the div I was able to align 2 divs next to each other.**
+
 - The images are not clickable, they are just for display.
 
 ![leftdivcss](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HtmlTaskCSSleftdiv.png)
