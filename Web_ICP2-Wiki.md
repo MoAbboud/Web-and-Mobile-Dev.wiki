@@ -21,7 +21,17 @@ My HTML document includes:
 
 ![Second page](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/HTMLTask2.png)
 
+The YouTube video can be played, paused, muted, lower and increase volume, etc.
 
+I split up the document into 4 sections. The top left, top right, bottom left, and bottom right.
+
+> The top left: is an article and contains 2 headers, an ordered list which contains a few details about why dogs are so great, and an unordered list that contains images of dogs, these images are not clickable.
+
+> The top right: is a div container, and it contains another div element that contains a header and an ordered list to describe the benefits of dogs on human health. Then it is followed by a header, paragraph, then span elements to make sure that the dog pictures stay on the same line. The dog pictures are clickable and it will redirect you to a new tab with the wiki page for the dog breed.
+
+> The bottom left div and bottom right div are placed in a div so that they wont overlap with the top 2 divs and make sure that they stay at the bottom.
+The bottom left div contains some information about
+ 
 
 ***
 
