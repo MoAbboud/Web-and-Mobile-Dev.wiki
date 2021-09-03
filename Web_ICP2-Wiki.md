@@ -91,11 +91,18 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 ![Google Taskbar](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskNotificationandProfile.png)
 
+> The display is straight forward, I added a notification bell icon and a profile image.
+
 ###  Code & CSS:
 
 ![GoogleTaskBarHTML](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTaskBarCode.png)
 
+> I removed the sign in button and added a reference to the profile image in the ordered list.
+> I also added the notification icon reference to the ordered list before the profile image.
+
 ![GoogleTaskbarCSS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskProfileCSS.png)
+
+> Through CSS I resized the image and gave the border a radius to make the profile image placed in a round container to make it very similar to the official google profile display page.
 
 ## Google Tab Suggestions:
 
@@ -103,13 +110,22 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 ![TabSuggest](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTabSuggestDisplay.png)
 
+> I created a grid as a placeholder for the images, to make it look organized and easily be able to design the tabs as I like.
+
 ### Code & CSS:
 
 ![TabSuggestCode](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTabSuggestCode.png)
 
+> The grid is mainly designed through CSS but the HTML code represents a set of div elements that will be used as containers for the images. Inside the div elements, there is an an image element nested inside an anchor element which is used to make the images clickable and will redirect a user to another page in a new tab.
+
 ![TabSuggestCSS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTabsCSS1.png)
 
 ![TabSuggestCSS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTabsCSS2.png)
+
+1. grid container: The container element is built through CSS by adding a class attribute to a div. Using the display attribute we specify what type of grid we want which is an in-line grid. The grid template columns and rows specify how many columns and rows you want respectively while reference the size of the column and row. The grid gap attribute specifies how wide or narrow the distance between the columns and rows.
+2. grid container -> div: I specified the size of the div inside of the grid-container and gave the div a border to make it look better and closer to the google tab suggestion feature.
+3. grid container -> div -> p: I referenced the p element and specified the type and size of font that will be displayed above the image, while giving it a subtle background color.
+4. grid container -> div -> a -> image: Finally, I resized the images inside the div elements to make sure they don't overlap and fit the div perfectly.
 
 
 ***
