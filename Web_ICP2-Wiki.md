@@ -122,10 +122,10 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 ![TabSuggestCSS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskTabsCSS2.png)
 
-1. grid container: The container element is built through CSS by adding a class attribute to a div. Using the display attribute we specify what type of grid we want which is an in-line grid. The grid template columns and rows specify how many columns and rows you want respectively while reference the size of the column and row. The grid gap attribute specifies how wide or narrow the distance between the columns and rows.
-2. grid container -> div: I specified the size of the div inside of the grid-container and gave the div a border to make it look better and closer to the google tab suggestion feature.
-3. grid container -> div -> p: I referenced the p element and specified the type and size of font that will be displayed above the image, while giving it a subtle background color.
-4. grid container -> div -> a -> image: Finally, I resized the images inside the div elements to make sure they don't overlap and fit the div perfectly.
+1. grid-container: The container element is built through CSS by adding a class attribute to a div. Using the display attribute we specify what type of grid we want which is an in-line grid. The grid template columns and rows specify how many columns and rows you want respectively while reference the size of the column and row. The grid gap attribute specifies how wide or narrow the distance between the columns and rows.
+2. grid-container -> div: I specified the size of the div inside of the grid-container and gave the div a border to make it look better and closer to the google tab suggestion feature.
+3. grid-container -> div -> p: I referenced the p element and specified the type and size of font that will be displayed above the image, while giving it a subtle background color.
+4. grid-container -> div -> a -> image: Finally, I resized the images inside the div elements to make sure they don't overlap and fit the div perfectly.
 
 
 ***
