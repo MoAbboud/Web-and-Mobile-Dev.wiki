@@ -104,7 +104,7 @@ The bottom left div and bottom right div are placed in a div so that they wont o
 
 ![GoogleTaskbarCSS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP2/GoogleTaskProfileCSS.png)
 
-- Through CSS I resized the image and gave the border a radius to make the profile image placed in a round container to make it very similar to the official google profile display page.
+- Through CSS I resized the image and used border-radius to place the profile image in a round container to make it very similar to the official google profile display page.
 
 ## Google Tab Suggestions:
 
