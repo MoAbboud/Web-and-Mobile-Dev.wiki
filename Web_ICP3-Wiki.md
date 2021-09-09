@@ -15,13 +15,13 @@ This weeks ICP3 assignment contains 2 parts:
 
 * The Design is very simple, 3 images that represent the choices, rock, paper, or scissors for the human player and 3 other pictures for the Computer. The user will click one of the images, then the computer's choice will be calculated right after. The winner will get determined after both choices have been entered.
 
-![https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavascriptTaskDesign.png](Basic Design)
+![BasicDesign](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavascriptTaskDesign.png)
 
 * There are 3 outcomes for the game:
 
 1. Human Wins by choosing the winning hand.
 
-![https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavascriptTaskDesignHumanWin.png](Human Win)
+![HumanWin](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavascriptTaskDesignHumanWin.png)
 
 2. Computer Wins by choosing the winning hand.
 
