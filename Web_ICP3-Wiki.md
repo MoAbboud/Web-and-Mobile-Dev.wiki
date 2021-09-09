@@ -15,6 +15,8 @@ This weeks ICP3 assignment contains 2 parts:
 
 * The Design is very simple, 3 images that represent the choices, rock, paper, or scissors for the human player and 3 other pictures for the Computer. The user will click one of the images, then the computer's choice will be calculated right after. The winner will get determined after both choices have been entered.
 
+* The images have a lower opacity than 1 to indicate that no choice has been made. Once the Human chooses an image the opacity will then become 1. The same applies for the Computer, once the choice is locked in the image will have full opacity.
+
 ![BasicDesign](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavascriptTaskDesign.png)
 
 * There are 3 outcomes for the game:
@@ -35,7 +37,42 @@ This weeks ICP3 assignment contains 2 parts:
 
 ## Code:
 
-* 
+# Head:
+
+![JSHead](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskHead.png)
+
+* Nothing complicated for the head section, just a reference to the CSS page used and it also includes the JS script that I will explain below.
+
+# JavaScript:
+
+![JS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskScript1.png)
+![JS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskScript2.png)
+
+* To start the function, we must understand what were are trying to achieve:
+1. A human has to enter his/her input.
+2. The computer will then select an input.
+3. A result will be announced: Human Win, Computer Win, or No Win and play again?
+
+* The javascript function **GetGameResponse **takes in one parameter which is the choice1 parameter. The choice 1 parameter represents the Human's choice.
+* Before we can do anything with the human's choice we must acquire the computer's choice.
+1. I created an array **arrayofChoice** that has the 3 options of which the computer is allowed to choose from.
+2. I created a variable **computerOutput** will randomly be assigned using **Math.Random()** the value between 0 and 2, which will be used to select the choice of the computer. So in other words, the random number chosen is the computer's choice. **Math.Floor** is used to make sure that the value is not a decimal.
+3. To visually determine the computers choice, I set the opacity of the image selected to 1, so if the computer choice was 0, so it will be the Rock, so the Rock image will be set to opacity 1.
+* We now have the human's choice and the computer's choice, so we must determine the winner.
+* The **MatchOutcome** is a label element, that will be used to inform the user the result. I set it's font color to black and set it to empty because we don't have a result yet.
+* Next through a series of **if** statements we will choose the outcome. To take a scenario, if the human chose _Scissors_ we will enter the statement checking if the **choice1** parameter is Scissors. It will enter the statement and then compare to the choice with the computer's choice through another series of **if** statements. if the computer had selected Rock randomly, the outcome would be Computer Wins! which will be printed on the screen for the user.
+* Finally, I disable the image button so that the user cannot click again on another image that might alter the answer he/she gave first.
+
+* The next function is the **Reset()** function, that resets the user interface once the user clicks on new game. The new game button is used after a result has been made whether the human or computer won, it will reset the images opacity to 0.3 and enable the buttons that were disabled when the previous game ended.
+
+# Body:
+
+![JSBody](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskBody.png)
+
+* The layout is 2 divs, the top one is for the human controls and the bottom for the computer controls. At the beginning of each div, I specified to who the controls are for using a paragraph element.
+* The images are basic image elements that are referenced in the CSS presented below. The images have an onclick attribute.
+* The onclick attribute is what triggers the JavaScript function. I passed the function a string to indicate that this is the choice the human selected when he clicks one of the images. Only one image can be clicked at a time.
+* The second div is for the computer control, which are basically non clickable images and they will not trigger an event. They're main function is to display the the computers output without having the user influencing the choice.
 
 
 ***
