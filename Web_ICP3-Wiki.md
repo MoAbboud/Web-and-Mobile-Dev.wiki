@@ -46,7 +46,8 @@ This weeks ICP3 assignment contains 2 parts:
 # JavaScript:
 
 ![JS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskScript1.png)
-![JS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskScript2.png)
+![JS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskScript21.png)
+
 
 * To start the function, we must understand what were are trying to achieve:
 1. A human has to enter his/her input.
@@ -62,6 +63,8 @@ This weeks ICP3 assignment contains 2 parts:
 * The **MatchOutcome** is a label element, that will be used to inform the user the result. I set it's font color to black and set it to empty because we don't have a result yet.
 * Next through a series of **if** statements we will choose the outcome. To take a scenario, if the human chose _Scissors_ we will enter the statement checking if the **choice1** parameter is Scissors. It will enter the statement and then compare to the choice with the computer's choice through another series of **if** statements. if the computer had selected Rock randomly, the outcome would be Computer Wins! which will be printed on the screen for the user.
 * Finally, I disable the image button so that the user cannot click again on another image that might alter the answer he/she gave first.
+
+![JSReset](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskScript3.png)
 
 * The next function is the **Reset()** function, that resets the user interface once the user clicks on new game. The new game button is used after a result has been made whether the human or computer won, it will reset the images opacity to 0.3 and enable the buttons that were disabled when the previous game ended.
 
