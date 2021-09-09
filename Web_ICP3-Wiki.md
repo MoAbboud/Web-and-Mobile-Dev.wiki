@@ -86,6 +86,8 @@ This weeks ICP3 assignment contains 2 parts:
 
 ## Design:
 
+![RWDDesign1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/RWDTaskDesign1.png)
+![RWDDesign2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/RWDTaskDesign2.png)
 
 
 ## Code:
