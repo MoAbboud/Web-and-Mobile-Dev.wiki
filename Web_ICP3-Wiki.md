@@ -62,7 +62,7 @@ This weeks ICP3 assignment contains 2 parts:
 * We now have the human's choice and the computer's choice, so we must determine the winner.
 * The **MatchOutcome** is a label element, that will be used to inform the user the result. I set it's font color to black and set it to empty because we don't have a result yet.
 * Next through a series of **if** statements we will choose the outcome. To take a scenario, if the human chose _Scissors_ we will enter the statement checking if the **choice1** parameter is Scissors. It will enter the statement and then compare to the choice with the computer's choice through another series of **if** statements. if the computer had selected Rock randomly, the outcome would be Computer Wins! which will be printed on the screen for the user.
-* Finally, I disable the image button so that the user cannot click again on another image that might alter the answer he/she gave first.
+* Finally, I disabled the image button so that the user cannot click again on another image that might alter the answer he/she gave first.
 
 ![JSReset](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskScript3.png)
 
@@ -74,8 +74,9 @@ This weeks ICP3 assignment contains 2 parts:
 
 * The layout is 2 divs, the top one is for the human controls and the bottom for the computer controls. At the beginning of each div, I specified to who the controls are for using a paragraph element.
 * The images are basic image elements that are referenced in the CSS presented below. The images have an onclick attribute.
-* The onclick attribute is what triggers the JavaScript function. I passed the function a string to indicate that this is the choice the human selected when he clicks one of the images. Only one image can be clicked at a time.
+* The onclick attribute is what triggers the JavaScript function **GetResponse(-string-)**. I passed the function a string to indicate that this is the choice the human selected when he clicks one of the images. Only one image can be clicked at a time.
 * The second div is for the computer control, which are basically non clickable images and they will not trigger an event. They're main function is to display the the computers output without having the user influencing the choice.
+* The last div contains the **NewGame ** button and the **MatchOutcome **label. The **MatchOutcome** label displays the results of the **GetResponse** function. The **NewGame** button will call the **Reset()** function, which will reset the user interface and start a new game for the user.
 
 
 ***
