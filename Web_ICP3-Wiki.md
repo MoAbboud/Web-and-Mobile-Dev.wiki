@@ -78,6 +78,12 @@ This weeks ICP3 assignment contains 2 parts:
 * The second div is for the computer control, which are basically non clickable images and they will not trigger an event. They're main function is to display the the computers output without having the user influencing the choice.
 * The last div contains the **NewGame ** button and the **MatchOutcome **label. The **MatchOutcome** label displays the results of the **GetResponse** function. The **NewGame** button will call the **Reset()** function, which will reset the user interface and start a new game for the user.
 
+# CSS:
+
+![JSCSS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavascriptTaskCSS1.png)
+![JSCSS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavascriptTaskCSS2.png)
+
+* The CSS elements are very basic, as a general overview most of them are to adjust the width and height, or adjust padding and position to visually adjust the images and finally to assign the images to the buttons and give them a border radius to give it a more circular edge.
 
 ***
 
