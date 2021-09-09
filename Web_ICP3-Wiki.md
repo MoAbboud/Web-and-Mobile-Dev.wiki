@@ -83,7 +83,7 @@ This weeks ICP3 assignment contains 2 parts:
 ![JSCSS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavascriptTaskCSS1.png)
 ![JSCSS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavascriptTaskCSS2.png)
 
-* The CSS elements are very basic, as a general overview most of them are to adjust the width and height, or adjust padding and position to visually adjust the images and finally to assign the images to the buttons and give them a border radius to give it a more circular edge.
+* The CSS elements are very basic, as a general overview most of them are to adjust the width and height, or adjust padding and position to visually adjust the images and finally to assign the images to the buttons and give them a border radius to give it a more circular edge. Finally, adjusting the font color and size.
 
 ***
 
