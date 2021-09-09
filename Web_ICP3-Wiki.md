@@ -13,5 +13,13 @@ This weeks ICP3 assignment contains 2 parts:
 
 ## Design:
 
+* The Design is very simple, 3 images that represent the choices, rock, paper, or scissors for the human player and 3 other pictures for the Computer. The user will click one of the images, then the computer's choice will be calculated right after. The winner will get determined after both choices have been entered.
+
+* Once the winner is determined, the user will have to click new game in order to reset the user interface.
+
+## Code:
+
+* 
+
 
 
