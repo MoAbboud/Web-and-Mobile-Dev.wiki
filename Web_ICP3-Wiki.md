@@ -92,8 +92,20 @@ This weeks ICP3 assignment contains 2 parts:
 
 ## Design:
 
-![RWDDesign1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/RWDTaskDesign1.png)
-![RWDDesign2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/RWDTaskDesign2.png)
-
+* The result of this assignment is to build the exact same page as the mock up, with the same colors and text font. I used the same images as well.
+* The 4 pages at the bottom are the links to my ICP pages, and the angular repository that I forked. I used these links because I don't have any GitHub projects other than the ones presented in the Web and Mobile Programming course.
 
 ## Code:
+
+# Head:
+
+* The head tag contains the reference for 2 CSS style sheets one that is local for the html elements and another for the bootstrap elements.
+* Also 2 meta tags and 2 scripts. 
+
+# Body:
+
+* The body is made up of bootstrap elements through divs. The entire page is a container with rows and columns that position and organizes the html elements.
+* The first div that nests the entire body code is the container element, inside we find separate row divs, and inside the rows we can find the column divs.
+
+# CSS:
+
