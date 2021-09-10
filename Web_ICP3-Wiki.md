@@ -37,13 +37,13 @@ This weeks ICP3 assignment contains 2 parts:
 
 ## Code:
 
-# Head:
+### Head:
 
 ![JSHead](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskHead.png)
 
 * Nothing complicated for the head section, just a reference to the CSS page used and it also includes the JS script that I will explain below.
 
-# JavaScript:
+### JavaScript:
 
 ![JS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskScript1.png)
 ![JS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskScript21.png)
@@ -68,7 +68,7 @@ This weeks ICP3 assignment contains 2 parts:
 
 * The next function is the **Reset()** function, that resets the user interface once the user clicks on new game. The new game button is used after a result has been made whether the human or computer won, it will reset the images opacity to 0.3 and enable the buttons that were disabled when the previous game ended.
 
-# Body:
+### Body:
 
 ![JSBody](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskBody.png)
 
@@ -78,7 +78,7 @@ This weeks ICP3 assignment contains 2 parts:
 * The second div is for the computer control, which are basically non clickable images and they will not trigger an event. They're main function is to display the the computers output without having the user influencing the choice.
 * The last div contains the **NewGame ** button and the **MatchOutcome **label. The **MatchOutcome** label displays the results of the **GetResponse** function. The **NewGame** button will call the **Reset()** function, which will reset the user interface and start a new game for the user.
 
-# CSS:
+### CSS:
 
 ![JSCSS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavascriptTaskCSS1.png)
 ![JSCSS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavascriptTaskCSS2.png)
@@ -97,15 +97,15 @@ This weeks ICP3 assignment contains 2 parts:
 
 ## Code:
 
-# Head:
+### Head:
 
 * The head tag contains the reference for 2 CSS style sheets one that is local for the html elements and another for the bootstrap elements.
 * Also 2 meta tags and 2 scripts. 
 
-# Body:
+### Body:
 
 * The body is made up of bootstrap elements through divs. The entire page is a container with rows and columns that position and organizes the html elements.
 * The first div that nests the entire body code is the container element, inside we find separate row divs, and inside the rows we can find the column divs.
 
-# CSS:
+### CSS:
 
