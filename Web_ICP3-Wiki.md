@@ -149,3 +149,6 @@ This weeks ICP3 assignment contains 2 parts:
 * Using the bootstrap the page has now become responsive and the images get resized as the browser gets smaller and bigger, this is an example of the repositioning of images when the browser is at the smallest width. Showing that the interface is responsive and can be displayed on a phone.
 
 
+***
+
+Video URL: 
