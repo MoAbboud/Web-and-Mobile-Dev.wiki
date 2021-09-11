@@ -151,4 +151,4 @@ This weeks ICP3 assignment contains 2 parts:
 
 ***
 
-Video URL: 
+Video URL: https://youtu.be/prDk48mkSPw
