@@ -97,7 +97,7 @@ This weeks ICP3 assignment contains 2 parts:
 ![RWDDisplay1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/RWDDisplay1.png)
 ![RWDDisplay2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/RWDDisplay2.png)
 
-* The result of this assignment is to build the exact same page as the mock up, with the same colors and text font. I used the same images as well.
+* The result of this assignment is to build a page similar to the mock up. I used the same images and font but focused the entire work on making the page responsive using bootstrap.
 * The 4 pages at the bottom are the links to my ICP pages, and the angular repository that I forked. I used these links because I don't have any GitHub projects other than the ones presented in the Web and Mobile Programming course.
 
 ## Code:
