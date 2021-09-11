@@ -9,7 +9,7 @@ This weeks ICP3 assignment contains 2 parts:
 ***
 
 
-**I created an index.html page to complete the JavaScript Task Click [here](https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Source/ICP-3/JavaScriptTask) to access the JavaScript task in my GitHub repo.**
+**I created an index.html page to complete the JavaScript Task.**
 
 ## Design:
 
@@ -90,7 +90,7 @@ This weeks ICP3 assignment contains 2 parts:
 ***
 
 
-**I used the input.html page that was given with the assignment to complete the RWD Task. Click [here](https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Source/ICP-3/RWDTask) to access the RWD task in my GitHub repo.**
+**I used the input.html page that was given with the assignment to complete the RWD Task.**
 
 ## Design:
 
