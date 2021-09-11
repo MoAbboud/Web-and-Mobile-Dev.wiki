@@ -108,6 +108,7 @@ This weeks ICP3 assignment contains 2 parts:
 
 * The head tag contains the reference for 2 CSS style sheets one that is local for the html elements and another for the bootstrap elements.
 * Also 2 meta tags and 2 scripts. 
+* I downloaded bootstrap by going to the bootstrap website and clicking on the download button, which then redirected me to a page with the option to download bootstrap or reference it using a couple of scripts and a link element plus the meta tags. I copied the lines and added them to the head element.
 
 ### Body:
 
