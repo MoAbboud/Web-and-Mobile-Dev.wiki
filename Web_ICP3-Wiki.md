@@ -122,6 +122,7 @@ This weeks ICP3 assignment contains 2 parts:
 
 * The images are assigned the img-fluid class, the img-fluid class allows the image to be resized smaller or bigger depending on how the page is resized. if is windowed or full screen.
 * The benefits of bootstrap include allowing the contain to take any shape no matter which device is being used. Therefore this page would look like a normal page when opened on a mobile browser.
+* I used the ability to add 2 or more classes to the same element so that I can add more CSS without effecting the bootstrap classes that are there by default.
 
 
 
