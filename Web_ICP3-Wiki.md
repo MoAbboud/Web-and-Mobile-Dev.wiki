@@ -46,7 +46,7 @@ This weeks ICP3 assignment contains 2 parts:
 ### JavaScript:
 
 ![JS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskScript1.png)
-![JS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskScript21.png)
+![JS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP3/JavaScriptTaskScript2.png)
 
 
 * To start the function, we must understand what were are trying to achieve:
