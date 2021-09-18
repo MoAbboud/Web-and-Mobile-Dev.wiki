@@ -34,7 +34,7 @@ I used the index.html that was provided in the lesson package to complete the Ho
 
 ## Code:
 
-# Head:
+### Head:
 
 * Most of the code was given so I will not explain most of it but I will explain what I added to the code
 
@@ -58,7 +58,7 @@ I used the index.html that was provided in the lesson package to complete the Ho
 * It is a very basic function, I used the same element ID as the method above with the same attributes and hardcoded the string and the image that were originally used in the beginning.
 * So now when the user removes the cursor from one of the images the hardcoded text and image will be set.
 
-# Body:
+###  Body:
 
 ![HoverBody](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP4/HVbody.png)
 
