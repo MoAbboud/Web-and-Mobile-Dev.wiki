@@ -65,12 +65,11 @@ I used the index.html that was provided in the lesson package to complete the Ho
 * I didn't edit much of the code that was given but the images were pretty much the same, the center image only had text but the image was referenced through CSS.
 * The bottom images, contains a custom src and 2 calls for functions, when the mouse hovers over the image **onmouseover** and the other function **onmouseout** when the mouse no longer hovers over the image.
 
+## CSS:
+
 ![HoverCSS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP4/HVCSS.png)
 
 * Similarly for the CSS I didn't edit much but I only added the image in the background-Image attribute.
-
-## CSS:
-
 
 ***
 
