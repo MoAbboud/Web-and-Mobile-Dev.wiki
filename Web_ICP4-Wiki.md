@@ -77,7 +77,43 @@ I created an GitHubAPI.html page to complete the GitHub User Finder app.
 
 ## Design:
 
+![GHDisplay1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP4/GitHubAPIDisplay.png)
+
+* I created a very simple html page using bootstrap, I spent too much time building and understanding how to use and read from an api, I focused mainly on achieving the functionality of the assignment.
+
+![GHDisplay2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP4/GitHubAPIDisplay1.png)
+
+* Using the username textbox, the user will enter the username he/she wants to get the data about, in this case I chose my own Github and the returned values were the avatar image, login, user id, user link, and the number of public repos.
+
 ## Code:
+
+### Head:
+
+![GHhead1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP4/GitHubAPIHead1.png)
+
+* Since I incorporated bootstrap and jQuery into my html so I included the stylesheet and CDN links for the bootstrap also, the jQuery script from the google CDN.
+
+![GHhead2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP4/GitHubAPIHead2.png)
+
+* I created a jQuery function, that contains another function that is triggered when the **Submit** button is clicked, the **on click** function contains another function that will be used to contain the ajax function that will call the GitHub api.
+* The ajax function takes in 3 parameters at the beginning, it can take more depending on the need. The first is the **type** which is the **Get** that will only return read-only data, since I don't need to send data to the api, I only need to read them. (Other types include post, put, patch, etc). The second parameter is the url for the api, and I have extended the url by referencing the textbox that will contain the username of the person that will have his information displayed. Finally, the third parameter is the data type which will be JSON because it is passed through a webservice.
+* The api result could vary depending on the data, it could return success or an error or something else, in this case we are focused on the error and success. Therefore in the success, we call another function that will read the data. In the error we will just return a string that will inform the user through the console that there is an error.
+* The success function takes in a parameter called **data** which will contain all the data from the GET type of the api.
+* For this assignments, the requested elements to be displayed are the name of the user, ID of the user, profile picture, and the link to the user's account.
+* In the success function, I will start to pick the data that I will need to be displayed. I stored the ID and the Login (which is the username) in labels using the **.append** and selecting the data using, **data.login** or **data.id**.
+* For the user link I used the **.attr** which allows me to specify which attribute I want selected in the specific element. The user link will be stored in an anchor element, so I will need to specify the **href** of the anchor tag. using the method **.attr("href", data.html_url);** I passed the **href** the **data.html_url** data to be stored in the anchor tag. Then I used the **.html** and passing it the **data.html_url** which will be the anchor html text that will be used to click on and take you to the page.
+* Similarly for the image element, using the **.attr** I specified the src of the image through **.attr("src", data.avatar_url)** also using **.attr("display", "inline");** to display the image, because I set the display attribute to none in CSS so that an empty container won't be displayed when there is no image before the a user name is submitted. Then I used the **fadeOut** and **fadeIn** to add more visual effects to the image.
+* Finally for the repo number that will display the number of public repos of the user. Using the **.html** I was able to pass the parameter of **data.public_repos** that contains the value to be displayed.
+* Moreover, I used the **e.preventDefault()** function that will prevent the page from refreshing and cause the data to be reset or lost.
+
+### Body:
+
+![GHbody1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP4/GitHubAPIBody1.png)
+
+
+
+![GHbody2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP4/GitHubAPIBody2.png)
 
 ## CSS:
 
+![GHCSS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP4/GitHubAPICSS.png)
