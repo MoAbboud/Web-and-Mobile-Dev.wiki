@@ -114,7 +114,7 @@ I created an GitHubAPI.html page to complete the GitHub User Finder app.
 
 * I have incorporated bootstrap in my html to make the page a bit more responsive, but the elements are very small so responsiveness won't be affected, so I wanted to keep my page as organized and as neat as possible.
 * I used a main div for the container and inside it there is more divs that represents the rows, inside of the row divs there are column divs. Most of the data are pretty basic and inside the divs are repeated and similar to the one before.
-* As an overview, each row contains an input, anchor, img, or label elements with another label element before them to specify what the other element will be about, whether it is an image or to enter the username.
+* As an overview, each row contains an input, anchor, img, or label elements with another label element before them to specify what the other element will be about, whether it is an image, to enter the username or number of repos.
 * The main function of this task was to focus on the jQuery to manipulate the data that will be presented in the HTML.
 
 ## CSS:
@@ -122,3 +122,9 @@ I created an GitHubAPI.html page to complete the GitHub User Finder app.
 ![GHCSS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP4/GitHubAPICSS.png)
 
 * For the avatar image, I set the width and the height of the image and also set the display attribute to none so that when the page is first loaded, there won't be an occupied empty space. As a result that will make the interface visually unpleasing.
+
+
+***
+
+
+Video URL:
