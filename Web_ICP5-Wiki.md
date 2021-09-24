@@ -19,7 +19,7 @@ add image...
 
 3. The To-Do directory in which the ICP 5 assignment will be typed was ready to use. **ng serve** was used so that a local development server is deployed and the code would be compiled and displayed in the web browser by using the link **http://localhost:4200/**. It is constantly running so whatever change is made in the backend, it will loaded automatically into the web browser.
 
-4. When the directory is successfully created and running without errors, I began adding references to the bootstrap in the **angular.json** file in the directory. I added the following lines:
+4. When the directory is successfully created and running without errors, I began adding references to the bootstrap in the **angular.json** file in the directory. I added the following lines to the scripts line:
 
 add image...      
 
@@ -29,3 +29,8 @@ add image...
 "./node_modules/jquery/dist/jquery.slim.min.js",
 "./node_modules/popper.js/dist/umd/popper.min.js",
 "./node_modules/bootstrap/dist/js/bootstrap.min.js"
+
+and to the styles line:
+
+"src/styles.css",
+"./node_modules/bootstrap/dist/css/bootstrap.min.css"
