@@ -16,7 +16,9 @@ In the beginning, I needed to install angular on my machine.
 2. Next I visited [Angular CLI](https://angular.io/cli) page that had further details about installing Angular on my machine using:
 
 **ng new To-Do**
+
 **cd To-Do**
+
 **ng serve**
 
 ![Angular1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/AngularCode.png)
