@@ -62,11 +62,11 @@ and to the styles line:
 
 ## To-Do Task:
 
-# HTML:
+### HTML:
 
 ![To-DoHTML](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/ToDoHTML.png)
 
-# TypeScript:
+### TypeScript:
 
 ![To-DoTS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TodoTypeScript.png)
 
@@ -74,11 +74,11 @@ and to the styles line:
 
 ## Countdown Timer:
 
-# HTML:
+### HTML:
 
 ![CountdownTimerHTML](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TimerHTML.png)
 
-# TypeScript:
+### TypeScript:
 
 ![CountdownTS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TimerCode1.png)
 
