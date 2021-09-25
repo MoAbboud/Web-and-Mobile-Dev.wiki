@@ -43,26 +43,37 @@ and to the styles line:
 
 5. Once the scripts were added, I was ready to continue with the project. I first completed the To-Do list task and then created a sub folder inside the app folder called **Timer**. Through the Angular 5 tutorial that was provided in the assignment, I was able to use one of the methods taught to include 2 projects in one.
 
-![TimerApp](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TimerinAppFolder.png)
-
 ![2Apps](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/2Apps.png)
 
+* I created the subfolder Timer that will be a new component which will be added to the first app, which is the to-do task. I was able to build the timer application inside this subfolder that contains an html, typescript, and css file. Once that is done, I can reference the Timer component in the **app.module.ts** file.
+
 ![Module.ts](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/AppComponent.png)
+
+* In the NgModule class, I add to the declarations the **TimerComponent** in addition to the **import { TimerComponent } from './Timer/Timer.component'** which will work as a reference to the Timer component files. I will discuss this more in the code, but for starters in order to reference the Timer component HTML file, in the main app HTML file I added the **<app-timer></app-timer>**.
 
 ***
 ## Design:
 
 ![Display1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display.png)
 
-I 
+* The design is very simple, I focused mainly on the functionality of the application and understanding how Angular works.
+* The To-Do task is in the beginning and the Countdown Timer task is at the bottom.
 
 ![Display2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display1.png)
 
+* Using the input field at the top, the user can add the information he/she wants to add as part of the to-do list. As demonstrated in the screenshot above, I already added 2 values and entered a third which I will add in the next screenshot.
+
 ![Display3](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display2.png)
+
+* After entering the information "Test1, test2, test3", the text in the input field is added to the list and connected with a delete button that can be used to remove the element from the to-do list. The next screenshot will demonstrate what will happen if we delete "test2" from the list, by clicking on the delete button.
+* After deleting "test2", all the elements stay in the same order they were before deletion. Therefore when the delete occurs, it occurs at the exact same spot where the element want, so the list isn't reorganized or effected by a delete to the first, last or middle element.
 
 ![Display4](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display4.png)
 
+
+
 ![Display5](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display5.png)
+
 
 ## Code:
 
