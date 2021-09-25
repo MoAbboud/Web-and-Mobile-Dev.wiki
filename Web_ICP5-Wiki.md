@@ -73,9 +73,11 @@ and to the styles line:
 
 ![Display4](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display4.png)
 
-
+* Next is the countdown task, which is also has a simple design elements. Using the input date time picker button at the far right of the input element, a small table will open that will allow the user to select the exact data and time he/she wishes to choose to start the countdown timer.
 
 ![Display5](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display5.png)
+
+* By clicking the desired date and time, the interface will automatically begin the computation and start the countdown timer from that exact moment. The user can choose any date or time he/she wants to choose.
 
 
 ## Code:
