@@ -45,10 +45,16 @@ and to the styles line:
 
 ![TimerApp](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TimerinAppFolder.png)
 
+![2Apps](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/2Apps.png)
+
+![Module.ts](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/AppComponent.png)
+
 ***
 ## Design:
 
 ![Display1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display.png)
+
+I 
 
 ![Display2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display1.png)
 
