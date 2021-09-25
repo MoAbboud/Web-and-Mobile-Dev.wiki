@@ -120,10 +120,39 @@ and to the styles line:
 
 ![CountdownTimerHTML](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TimerHTML.png)
 
+1. Similarly like the To-do task, it has the same div elements, containers, rows, and columns, I will not explain it as before as it is the same.
+2. The first row contains the span elements which display the days, hours, minutes, seconds. That contain the innerHTML components for each span that will be declared in the typescript.
+3. The second row contains the input element which has the **type="datetime-local"** that will prompt the user a button, that when clicked will open a date and time picker which will automatically create a string with the date and time data. Using the **(input)="getTime($event)"** I am able to trigger an event in typescript called **getTime($event)** which will send the datetime string to the typescript where it will be saved in a string variable. Also I have a paragraph element that will display to the user more information about the date he/she selected.
+
 ### TypeScript:
 
 ![CountdownTS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TimerCode1.png)
 
+1. Similarly to the first app component. The component class contains the selector, templateUrl, and styleUrl. Also included the import features that will be used in the typescript code.
+2. The TimerComponent class implements the OnInit and OnDestroy.
+* OnInit: That will allow us to call the **ngOnInit()** that will be used to create a start interval to start the countdown timer clock. The interval takes in a time interval in which a specified function **this.getTimeDifference();** will be called every interval period repeatedly, in this case it is 1000ms = 1 second. The function will be continuously and repeatedly called until the application is stopped or when **ngOnDestroy** is called.
+* OnDestroy: Will allow us to call the **ngOnDestroy** function that will terminate the subscription variable and stop the countdown timer.
+3. A **subscription** object is declared at the top of the class, the subscription object is known as an observable which will provide support for passing data throughout the application. It will be used at the bottom functions which will be discussed at the end.
+4. Next I created a date variable that contains the current date and time information. After that I declared the basic information needed for time elements, such as declaring the amount of milliseconds in a second, hours in a day, minutes in an hour, seconds in a minute. Then initializing the elements that will be used to display the values in the HTML interface: **timeDifference**, **secondsToDday**, **minutesToDday**, **hoursToDday**, and **daysToDday**.
+5. Finally we have the **getTimeDifference()** method that will get the difference of milliseconds between the user selected date and the current date time. As long as the difference is greater than zero, we will call the **this.allocateTimeUnits(this.timeDifference);** passing it the **timeDifference **value that we got from the beginning of the method, which is the difference in milliseconds.
+
 ![CountdownTS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TimerCode2.png)
 
+1. The **private allocateTimeUnits(timeDifference: number)** function, will take in the **timeDifference** and be processed in-order to display the count down timer values.
+* To get the seconds from the milliseconds, we first divide the timeDifference with the number of milliseconds in a second modulo the number of seconds in a minute.
+* To get the minutes from the milliseconds, we first divide the timeDifference with the number of milliseconds in a second multiplied with the number of minutes in an hour modulo the number of seconds in a minute.
+* To get the hours from the milliseconds, we first divide the timeDifference with the number of milliseconds in a second multiplied with the number of minutes in an hour and number of seconds in a minute modulo the number of hours in a day.
+* Finally, to get the days from the milliseconds, we first divide the timeDifference with the number of milliseconds in a second multiplied with the number of minutes in an hour and number of seconds in a minute and the number of hours in a day.
+* When all the calculation is done, the values are then displayed in the HTML components that will be displayed for the user.
+2. The **getTime(event: any)** stores the value that is entered into the input element in the HTML using a unidirectional flow of data from HTML to typescript. The string value that is entered is converted to a date using the **new Date();** and stored in a date variable **date** that is used in the **getTimeDifference()** function above.
+
 ![CountdownTS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TimerCode3.png)
+
+1. **ngOnInit()**: Declares the subscription object and adds an interval function that runs every 1000 milliseconds, which will call subscribe and take the function **this.getTimeDifference();**. As a result it will repeatedly run the function every second.
+
+2. **ngOnDestroy()**: This function will call **this.subscription.unsubscribe();** function that will cause the subscribe function called in the **ngOnInit()** to stop and the interval will be halted so that the function will stop being called every seconds.
+
+
+***
+
+Video URL:
