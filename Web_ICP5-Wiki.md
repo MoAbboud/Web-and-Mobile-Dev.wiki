@@ -102,13 +102,13 @@ and to the styles line:
 
 ### TypeScript:
 
-![To-DoTS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TodoTypeScript.png)
+![To-DoTS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TodoTypeScript4.png)
 
 1. At the top of the page we can find the import methods that reference and allow the directives and methods to function.
 2. Next we have the **@Component** which contains the **selector** that identifies this directive in the template. Also we can find the **templateUrl** which contains the reference to the html file that will be used to reference all the html elements and design. Finally we have the **styleUrls** that contains the reference to the CSS file which contains all the CSS attributes and modifications to the design.
 3. In the **export class AppComponent()** we can start creating and initializing all the variables and methods in typescript that we wish to integrate into the project. First we being with declaring the **items** array that will contain the tasks the users have entered.
 
-![To-DoTS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TodoTypeScript2.png)
+![To-DoTS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TodoTypeScript3.png)
 
 4. The typescript file contains the 2 methods, the **addtolist()** and **deleteTask(index: number)**:
 * The addtolist() contains an **if-statement** that checks the input field if it is empty or not, if it is empty we don't want to add an empty field with a delete button, so only when the input field is not empty, a new task will be pushed into the **items** array.
