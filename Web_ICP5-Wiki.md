@@ -68,9 +68,20 @@ and to the styles line:
 
 # TypeScript:
 
+![To-DoTS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TodoTypeScript.png)
+
+![To-DoTS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TodoTypeScript2.png)
+
 ## Countdown Timer:
 
 # HTML:
 
+![CountdownTimerHTML](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TimerHTML.png)
+
 # TypeScript:
 
+![CountdownTS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TimerCode1.png)
+
+![CountdownTS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TimerCode2.png)
+
+![CountdownTS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TimerCode3.png)
