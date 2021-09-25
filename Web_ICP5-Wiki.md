@@ -77,7 +77,7 @@ and to the styles line:
 
 ![Display5](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display5.png)
 
-* By clicking the desired date and time, the interface will automatically begin the computation and start the countdown timer from that exact moment. The user can choose any date or time he/she wants to choose.
+* By clicking the desired date and time, the interface will automatically begin the computation and start the countdown timer from that exact moment. The user can choose any date or time he/she wants to choose. Moreover, to add more clarity to the interface, I display to the user the exact date and time that the user has chosen to start the countdown timer.
 
 
 ## Code:
@@ -88,9 +88,24 @@ and to the styles line:
 
 ![To-DoHTML](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/ToDoHTML.png)
 
+* Since the To-Do and Timer HTML codes are in separate files yet the Timer Component is referenced inside the To-Do HTML code and they are both connected through the **app.module.ts** page.
+* Through the scripts that I added in the **angular.json**, I was able to include bootstrap to my project. Using the container, row, and column classes that are built in bootstrap, I organized my interface to make it more responsive.
+
+1. In the first row, I included the title of the task to separate between the To-Do task and the countdown timer.
+2. Next I added another row, that contains 2 columns, one for the input and the other for the button.
+
+* The input element contains **[(ngModel)]="newTask"** Which will provide bidirectional data binding of information between typescript and html. Using this technique, we can reference data through the **newTask** back to the typescript. Through the "Add Task" button an **click** property is used that will trigger the function **addToList()** which will be used to push tasks entered in the input element into an array of tasks. I will discuss this more when we reach the typescript code.
+
+3. Next is the 3rd row that will contain the **ngFor** directive, which is used to constantly repeat a section of the HTML over and over again according to the amount of values that are found in the **items** array. The repeated code will be in the form of 2 columns, the first will have the string which is the information the user entered to be part of the to-do list in the input element at the top, and the second column will contain the delete button which will allow the user to delete the item if it is completed or he/she doesn't want to do it anymore.
+
+4. Finally at the bottom of the page, I added the **<app-timer></app-timer>** which is a reference to the Timer component HTML, which I will talk about in the Timer section at the bottom.
+
 ### TypeScript:
 
 ![To-DoTS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TodoTypeScript.png)
+
+1. At the top of the page we can find the import methods that reference and allow the directives and methods to function.
+2. Next we have the **@Component** which contains the **selector** that identifies this directive in the template. Also we can find the **templateUrl** which contains the reference to the html file that will be used to reference all the html elements and design. Finally we have the **styleUrls** that contains the reference to the CSS file which contains all the CSS attributes and modifications to the design.
 
 ![To-DoTS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TodoTypeScript2.png)
 
