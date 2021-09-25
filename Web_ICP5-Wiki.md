@@ -66,6 +66,9 @@ and to the styles line:
 ![Display3](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display2.png)
 
 * After entering the information "Test1, test2, test3", the text in the input field is added to the list and connected with a delete button that can be used to remove the element from the to-do list. The next screenshot will demonstrate what will happen if we delete "test2" from the list, by clicking on the delete button.
+
+![Display3](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display3.png)
+
 * After deleting "test2", all the elements stay in the same order they were before deletion. Therefore when the delete occurs, it occurs at the exact same spot where the element want, so the list isn't reorganized or effected by a delete to the first, last or middle element.
 
 ![Display4](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display4.png)
