@@ -48,4 +48,29 @@ and to the styles line:
 ***
 ## Design:
 
+![Display1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display.png)
+
+![Display2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display1.png)
+
+![Display3](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display2.png)
+
+![Display4](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display4.png)
+
+![Display5](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/Display5.png)
+
 ## Code:
+
+## To-Do Task:
+
+# HTML:
+
+![To-DoHTML](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/ToDoHTML.png)
+
+# TypeScript:
+
+## Countdown Timer:
+
+# HTML:
+
+# TypeScript:
+
