@@ -106,6 +106,7 @@ and to the styles line:
 
 1. At the top of the page we can find the import methods that reference and allow the directives and methods to function.
 2. Next we have the **@Component** which contains the **selector** that identifies this directive in the template. Also we can find the **templateUrl** which contains the reference to the html file that will be used to reference all the html elements and design. Finally we have the **styleUrls** that contains the reference to the CSS file which contains all the CSS attributes and modifications to the design.
+3. In the **export class AppComponent()** we can start creating and initializing all the variables and methods in typescript that we wish to integrate into the project. First we being with declaring the **items** array that will contain the tasks the users have entered.
 
 ![To-DoTS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP5/TodoTypeScript2.png)
 
