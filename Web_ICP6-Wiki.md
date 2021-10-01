@@ -34,7 +34,7 @@ I started from scratch and didn't use the code presented in the ICP created a ne
 
 ![Display3](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/Display3.png)
 
-* In the second case where the user clicks on the restaurant radio button and then enters the name of the restaurant or food type he/she is looking for, in this case it is pizza, then clicks search, the following list will appear. The list will contain cards that will contain the image of the recipe, name, recipe owners, the amount of calories, cuisine type, and the amount of people it serves.
+* In the second case where the user clicks on the restaurant radio button and then enters the name of the restaurant or food type he/she is looking for, in this case it is pizza, then clicks search, the following list will appear. The list will contain cards that will contain the name of the restaurant, location, including state and country, cross street, latitude, longitude, and category.
 
 ## Code:
 
@@ -42,9 +42,13 @@ I started from scratch and didn't use the code presented in the ICP created a ne
 
 ![HeaderHTML](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/HeaderHTML.png)
 
+* Using bootstrap I implemented this simple navbar, which contains the title of the page, ICP 6 API Task and an anchor element the recipe which contains the title recipe search. This could be used for the future purposes where we could add more tabs so that we could add more features.
+
 ### API Task RecipeRestaurant-Search HTML:
 
 ![HTML1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/APITaskHTML1.png)
+
+* 
 
 ![HTML2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/APITaskHTML2.png)
 
