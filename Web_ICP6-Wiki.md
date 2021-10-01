@@ -16,13 +16,25 @@ I started from scratch and didn't use the code presented in the ICP created a ne
 
 ![NGModule](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/AppNgModule.png)
 
+* In the NgModule class, I add to the declarations for the HeaderComponent and the ReciperestaurantSearchComponent in addition to the import { ReciperestaurantSearchComponent } from './reciperestaurant-search/reciperestaurant-search.component' which will work as a reference to the Reciperestaurant component files. I will discuss this more in the code, but for starters in order to reference the Reciperestaurant component HTML file, in the main app HTML file I added them to the **app.module.ts**.
+
+![Appcall](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/AppHTML.png)
+
+* To call all the applications and join them all together in the same page, I referenced both the header component and the reciperestaurant search component.
+
 ## Design:
 
 ![Display1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/Display1.png)
 
+* The design is very simple, using bootstrap to create a responsive webpage, I created the navbar at the top of the page. For future implementations, there is the option to add more elements to the navbar in case there was more pages, but for this ICP there is only one page which is the main page. It is made up of an input field with a search button and two radio buttons that will be used to reference which API to call, if the user wishes to find a recipe, he/she can click on recipe and type in the input field the name of the recipe then search. If the user wanted to find restaurants near him/her, the user will have to click on the restaurant radio button and then type the name of the restaurant they want to find.
+
 ![Display2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/Display2.png)
 
+* In the first case where the user clicks on the recipe radio button and then enters the name of the recipe, in this case it is pizza, then clicks search, the following list will appear. The list will contain cards that will contain the image of the recipe, name, recipe owners, the amount of calories, cuisine type, and the amount of people it serves.
+
 ![Display3](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/Display3.png)
+
+* In the second case where the user clicks on the restaurant radio button and then enters the name of the restaurant or food type he/she is looking for, in this case it is pizza, then clicks search, the following list will appear. The list will contain cards that will contain the image of the recipe, name, recipe owners, the amount of calories, cuisine type, and the amount of people it serves.
 
 ## Code:
 
