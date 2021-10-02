@@ -64,9 +64,23 @@ I started from scratch and didn't use the code presented in the ICP created a ne
 
 ![APITS](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/TSCode1.png)
 
+* First I started by importing the APITaskService to be able to use it in the code. Next I created the component which holds the references for the HTML page and the CSS, also the selector property. Next the **ReciperestaurantSearchComponent** class implements the **OnInit** which will allow me to use the  **ngOnInit** function in the class. Then I initialized the constructor that will take in the API service of type APITaskService which will be used to reference the API functions in the API service class.
+
+* For the variables there are 5 that played a role in the application, the **DataRowRecipe ** that will contain the data returned from the Recipe API, then **DataRowRestaurant** will contain the data returned from the Restaurant API. The **DataRowVenues** will continue an object from the **DataRowRestaurant** to be able to extract the restaurant details.
+
+* The **Search** variable will contain the values from the input element. The **Mode** will contain a reference to which radio button is clicked, whether it is a recipe or restaurant and will be used to determine which API will be called.
+
 ![APITS1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/TSCode2.png)
 
+* The **ngOnInit** function will be responsible for triggering the API function calls from the API folder. Depending on the Mode, whether it is a restaurant or recipe, the we will enter the if statement to check for the API call. If the mode is recipe, we will go into the recipe section and call the recipe API from the API folder. The function will take the **search** variable as input, which is the value from the input. Using an observable function **Subscribe** we will get the data of the API call. Once the data is ready, an object of that data called **data['hits']** is stored in the **DataRowRecipe** object. Then I will set the **DataRowVenues** object to null, just in case the restaurant API was called first, so that only one object can appear in the interface at once.
+
+* Similarly for once the **Mode** is on restaurant. The restaurant API will be called and the **data['response']** will be stored in the **DataRowRestaurant** which I then will reference the **DataRowRestaurant["venues"]** to get access to the venues and details of the restaurants, that the user searches for. Finally I will set the **DataRowRecipe** to _null_ which will remove the recipe list from the display.
+
 ![APITS2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/TSCode3.png)
+
+* The **getRecipeSearch(event: string)** function is triggered when the user clicks on the submit button, it will call the **ngOnInit()** function that will take the input from the input element and get call the API function depending on the **Mode** selected.
+
+* Finally the **onItemChange(event: any)** function is triggered when the user clicks on one of the radio buttons, the function will store the selected radio button value inside the **Mode** variable that will be used in the **ngOnInit()** function.
 
 ### API Folder TypeScript:
 
