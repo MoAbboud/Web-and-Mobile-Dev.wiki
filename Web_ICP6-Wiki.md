@@ -8,6 +8,8 @@ Similarly to the previous ICP (ICP-5) angular was already installed, so all I ha
 
 I started from scratch and didn't use the code presented in the ICP created a new application called API Task which will contain the ICP-6 assignment.
 
+* Before I started my application I had to create an account on [foursquare](https://foursquare.com/) that will provide me with the Client_ID and Client_Secret. Also I created an account on [Edamam](https://www.edamam.com/) that will also provide me with the App_ID and the App_Key. Both the Client and App credentials will allow me to make the call to these website's API and successfully return data for this task to be completed. 
+
 ![FileView](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/Explorer%20View.png)
 
 * I first created a sub folder inside the app folder called API. Which contains the call methods for the APIs, both the recipe search and the restaurant finder. The code will be discussed in the **Code** section.
@@ -86,7 +88,17 @@ I started from scratch and didn't use the code presented in the ICP created a ne
 
 ![APIFolder](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/APITSCode1.png)
 
+* The API folder doesn't have any HTML but will contain only typescript of the functions that will all the API function. Using the **HTTPClient** that we imported we can use the **get.http()** function that will be used to make the API call to return the data.
+
 ![APIFolder1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/APITSCode2.png)
+
+* In the APITaskService class, it contains a constructor class that takes in a HTTPClient object **http**. I have initialized a few variables that will be very important to complete the API Task.
+
+* The **API_Key_RecipeSearch** and **APP_ID_RecipeSearch** contains the key and APP_ID that I will need to successfully call in the API. Those 2 will help identify the applications traffic for the API producer and allow data to be returned to the user when called. Without the key or APP_ID the API will not work.
+
+* Similarly for the **Client_ID_RestaurantSearch** and **Client_Secret_RestaurantSearch**, those 2 values will help the API producer identify the traffic and allow data to be returned to the user from the producer.
+
+* I created 2 functions, the first is the **getRecipe(recipeSearch: string)** which is the API function that will call the Recipe API. In this function the return will be a function **http.get()** That will take the API URL as a parameter, with the **APP_ID ** and **APP_Key** concatenated with the string. At the end of the url, I will concatenate the **recipeSearch** value which is the user input from the input field of the display. The second function is the **getRestaurant(restaurantSearch: string)** function which will call the Restaurant API. Similarly like the first one, the function will return a function **http.get()** that will contain a the API URL, concatenated with the **Client_ID_RestaurantSearch** and **Client_Secret_RestaurantSearch**, the url will contain the limit = 15 which is the amount of results that are to be returned when the API is called, also the longitude and latitude are also added to specify the location where the search will begin and find the restaurants close to that location. At the end of the URL I concatenated the **restaurantSearch** that is the user's input from the input element in the display.
 
 ***
 
