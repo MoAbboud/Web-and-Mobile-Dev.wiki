@@ -88,7 +88,9 @@ I started from scratch and didn't use the code presented in the ICP created a ne
 
 ![APIFolder](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/APITSCode1.png)
 
-* The API folder doesn't have any HTML but will contain only typescript of the functions that will all the API function. Using the **HTTPClient** that we imported we can use the **get.http()** function that will be used to make the API call to return the data.
+* The API folder doesn't have any HTML but will contain only typescript of the functions that will all the API function. Using the **HTTPClient** that I imported we can use the **get.http()** function that will be used to make the API call to return the data.
+
+* Using the **Injectable** that I imported I was able to use **Injectable** that will provide instances to instantiating components. The component instantiates a service while the injector provides that instance. As a result it will be made available to all components. Therefore, I was able to use it in the RecipeRestaurant-Search typescript.
 
 ![APIFolder1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP6/APITSCode2.png)
 
