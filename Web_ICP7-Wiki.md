@@ -9,18 +9,55 @@ This ICP focused mainly on MEAN Stack and the way we implement a MEAN Stack appl
 
 1. First I had to install the MongoDB application, by going to [this](https://www.mongodb.com/try/download/community) website. I downloaded an executable file and went along with the installation process until MongoDB was successfully installed.
 
-![Compass1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/MongoDBInstallationPage.png)
+![Compass0](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/MongoDBInstallationPage.png)
 
 Next I ran this command line in the cmd application to create a MongoDB instance on my local device by giving it the executable path and providing the second path to stor : "C:\...\MongoDB\Server\5.0\bin\mongod.exe" --dbpath C:\...\MongoDB\DB. After the run operation was complete I had successfully created the MongoDB instance locally and was ready to use.
 
 Once MongoDB is ready, MongoDB's Compass was ready to be used too, The MongoDB Compass is an interface that always the user to view the databases he has stored on the local device.
 
+![Compass1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/MongoDBCompass1.png)
+
+* The first page displays the connection string input that would be needed if the user wants to enter a specific database. But in this case we will use the default connection string by not adding anything and just clicking the connect button.
+
+![Compass2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/MongoDBCompass2.png)
+
+* After connecting through the default connection string we will enter the main page of the database that displays all the current databases that have been created by default and the databases that the user has created. The first 3 are default databases that were created once MongoDB was installed. All our work will be in the **mean-angular6** database that was created by me to complete the ICP Task.
+
+![Compass3](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/MongoDBCompass3.png)
+
+* I clicked on **mean-angular6** to display it content and we can find a table inside the database for books. The books table was created through code which will be explained later in this WIKI.
+
+![Compass4](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/MongoDBCompass4.png)
+
+* In the beginning before testing I had emptied the table to display what an empty table looks like. Currently there is no data therefore if we run the application no data will be displayed.
+
+![Compass5](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/MongoDBCompass5.png)
+
+* But in order to display both an empty and a non empty table, I added a row in the table for books. The row contains:
+
+1. **id**: A unique ID given out by MongoDB for each row in the table.
+2. **isbn**: International standard book number for the book.
+3. **title**: Title of the book.
+4. **description**: A general informative description of the book.
+5. **author**: The author of the book.
+6. **publisher**: The publisher of the book.
+7. **published_year**: The year in which the book was published.
+8. **updated_date**: The date in which the book was published.
+
+Therefore the following data will be stored and displayed to the user, where the user will be able to manipulate by reading, creating, updating, or deleting the data.
+
+2. In order to start working on the ICP, I downloaded the package **Lesson_7.zip** that was given as a starter code for this ICP, then opened it in webstorm. I navigated to the Library Management System folder and ran the following command line: **npm install node-sass** which then installed the **node_modules** folder. Which installed all the dependencies and frameworks like jQuery, bootstrap, and more, that were essential to run the code and display it in the browser.
+
+* The Library Management System folder contains a complete project that creates the connection to the MongoDB, creates the database, and creates the table. Moreover, there exists the read and create functions that were sufficient enough to allow the user to view the data and create new data. Using components the functions were organized into 3 components. The create page and functions can be found in the **book-create** component, the update function and interface are found in the **book-edit**, and finally the view function and interface are found in the **book-details** component. The **book-details** component is created to be able to view the data and give the user the option to either delete or update the data. This is the stage where the ICP task started.
+
+* Finally once everything was installed and set, I was able to run the page using **npm run start** that compiled all the code and allows the user to display the interface through this url: **http://localhost:3000/**.
 
 
+***
 
-MongoDB install and run cmd line and compass.
 
-2. npm install node-sass, npm run start and http://localhost:3000/
+## Code:
 
-3. LibraryManagementSystem
+### HTML:
 
+### TYPESCRIPT:
