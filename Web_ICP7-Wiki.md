@@ -60,4 +60,34 @@ Therefore the following data will be stored and displayed to the user, where the
 
 ## HTML:
 
+### Book Component:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/BookCompHTML.PNG?raw=true)
+
+In this HTML Code, we display all the books held in our database using *ngfor and the card container. We get the book details that we put inside the card from the TS.
+
+### Book-Create:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/BookCreateHTMLOne.PNG?raw=true)
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/BookCreateHTMLTwo.PNG?raw=true)
+
+We created a form to get users' input for the associated fields in our book object. The submit button on the form sends this information back to the TS where it will be stored in our database.
+
+### Book Detail:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/BookDetailsHTMLOne.PNG?raw=true)
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/BookDetailsHTMLTwo.PNG?raw=true)
+
+In this code, we have a back button that routes us back to our books component. We also have a summary "table" in a card container where all of the details of the book are displayed. Lastly, we have an edit button that routes to our edit component and appends the book id to the route address and a delete button to delete the book from our database.
+
+### Book Edit:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/EditCompHtmlOne.PNG?raw=true)
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/EditCompHtmlTwo.PNG?raw=true)
+
+The code here is similar to the code in the create book component. The major difference here is that we populate the input fields with details about the book being edited.
+ 
 ## TYPESCRIPT:
