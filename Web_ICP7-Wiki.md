@@ -56,8 +56,8 @@ Therefore the following data will be stored and displayed to the user, where the
 ***
 
 
-## Code:
+# Code:
 
-### HTML:
+## HTML:
 
-### TYPESCRIPT:
+## TYPESCRIPT:
