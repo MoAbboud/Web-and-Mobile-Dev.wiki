@@ -91,3 +91,30 @@ In this code, we have a back button that routes us back to our books component. 
 The code here is similar to the code in the create book component. The major difference here is that we populate the input fields with details about the book being edited.
  
 ## TYPESCRIPT:
+
+In this section, we only included the TS that was relevant to the task for the ICP.
+
+### TS For Edit:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/TSForEditComponentPartOne.PNG?raw=true)
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/TsForEditComponentPartTwo.PNG?raw=true)
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/TypeScriptForEditComponentPar3.PNG?raw=true)
+
+In the constructor, we perform our dependency injection and inject in ActivatedRoute, Router, ApiService, and FormBuilder objects. In the ngOnInit method, we read in the book id and pass it to book details along with initializing the fields related to the book we are storing in the database. In the onFormSubmit method we use our API service to update the book after we have a successful update we route back to book details. In the get book details method, we get the information related to the book then populate the fields in the template. We get the book information with another API service call.
+
+### TS for Delete In Book Details:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/TsForDeleteInBookDetialOne.PNG?raw=true)
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/TsforDeleteInBookDetailsTwo.PNG?raw=true)
+
+Our dependency injection is the same as the section before in this component. In our ngOnInit method, we pass the book's id to getBookDetails. In getBookDetails we make an API call to get the book details and set books to the data we receive back. The deleteBook method takes an id and makes an API call to delete the book then routes us back to our book component.
+
+### Express JS code (Book.js):
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/BookJSExpressCommands.PNG?raw=true)
+
+We use Express to run methods to edit our data in the database. We run put for update and we run delete for deleting our document based on the id we pass in. The function held in our put command finds the book by id then updates the body of the response with new information. The function held in our delete command finds the book based on id in our database and deletes it.
+
