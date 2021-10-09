@@ -118,3 +118,30 @@ Our dependency injection is the same as the section before in this component. In
 
 We use Express to run methods to edit our data in the database. We run put for update and we run delete for deleting our document based on the id we pass in. The function held in our put command finds the book by id then updates the body of the response with new information. The function held in our delete command finds the book based on id in our database and deletes it.
 
+## Output:
+### Edit:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/OutputBeforeDBedit.PNG?raw=true)
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/OutputBeforeEdit.PNG?raw=true)
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/OutputEditBeforeEdit.PNG?raw=true)
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/OutputAfterEdit.PNG?raw=true)
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/OutputAfterEditDB.PNG?raw=true)
+
+This shows the process of an edit and its effect on the database.
+
+### Delete:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/OutputBeforeDBedit.PNG?raw=true)
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP7/AfterDelete.PNG?raw=true)
+
+We deleted our only document from our database and as a result, the database is empty.
+
+## References:
+
+This article helped us finish this ICP: https://www.positronx.io/mean-stack-tutorial-angular-7-crud-bootstrap/
+
