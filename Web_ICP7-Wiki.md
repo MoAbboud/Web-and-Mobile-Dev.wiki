@@ -2,6 +2,31 @@
 
 1. Library Management System (Update and Delete) Task.
 
+# Preface:
+
+# Web_ICP7
+
+```
+Name:Caleb German
+Email:cvgq6b@mail.umkc.edu
+ICP Report:https://github.com/MoAbboud/Web-and-Mobile-Dev/wiki/Web_ICP7-Wiki
+ICP Video:https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=12f7acff-68d9-410a-86c2-adbc01452213
+GitHub (Sourcecode): https://github.com/UMKC-APL-WebMobileProgramming/ICP7-canismajor88/tree/main/Web_Lesson7
+```
+```
+Partner:
+Name:Mohamad Abboud
+
+Email:maadz9@umkc.edu
+
+ICP Report:https://github.com/MoAbboud/Web-and-Mobile-Dev/wiki/Web_ICP7-Wiki
+
+ICP Video:https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=12f7acff-68d9-410a-86c2-adbc01452213
+
+GitHub (Sourcecode):https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/Source/ICP-7/LibraryManagementSystem
+
+```
+
 
 ***
 
