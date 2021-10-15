@@ -104,4 +104,4 @@ I started from scratch and didn't use the code presented in the ICP created a ne
 
 ***
 
-Video link: 
+Video link: https://youtu.be/7SKxOo5-3u8
