@@ -1,6 +1,6 @@
 # ICP-8 Wiki
 
-- Login page task.
+1. Login page task.
 
 
 ***
