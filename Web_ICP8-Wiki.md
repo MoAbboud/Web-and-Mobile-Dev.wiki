@@ -76,6 +76,8 @@
 
 ![Login2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP8/MainActivity2.png)
 
+- The validate function used to validate the user's credentials was given as source code for this ICP assignment. The code takes in the users input and checks if it matches the admins credentials then contains an if statement to manage the response whether it is invalid or valid. However, I didn't use the if statement for the valid response, only for the invalid where I added a **Toast.makeText** function that will display a small pop up that there was an "Invalid Login". In the above screenshot I used the global variable **validationFlag** in the **onCreate** function to go to another activity which is the main menu.
+
 ![mainmenuCode](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP8/MainMenuCode.png)
 
 - For the main menu page, similar to the login page it has a very simple layout. The **onCreate** function will create the **mainmenu** layout page and all the elements in it, using the **findViewById(R.id.logoutBtn)** I am able to initialize the variable **logoutBtn** and reference it in the code. After that I set an **onClickListener** to the **logoutBtn**. In the **onClickListener** I created a new Intent object, and referenced the current page, and the page which I want to go to which is the **MainActivity**. Finally using the **startActivity(intent)** the app will take me back to the login page to which **MainActivity** references.
