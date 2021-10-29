@@ -36,6 +36,8 @@ GitHub (Source code):https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/So
 
 * This page will be presented to the user when the summary button is clicked. At the top of the page we have the **Order Summary** text view, under it I have filled the user input that was provided in the previous page (the main page). The summary field where the input is organized and displayed, displays the name first, also adding that the pizza's that will be ordered will have the following ingredients: mushrooms and cheese. These values do not remain the same for each order, if the user checks different checkboxes the ingredients presented at the end will be different. Next I add the quantity, how many pizzas have been ordered. Then finally the price which is calculated in the code after initializing the price for the pizza and the ingredients, last but not least, I displayed to the user the price of each element that made up the price, so that they can adjust the order to suit their desire. 
 
+* The user can click the return to order button and will be returned to the main page to adjust the order or order the pizza.
+
 ![Display4](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/4AppOrderEmail.jpg)
 
 * This page will be displayed when the user clicks the order button in the main page, it will direct the user to the platform of his/her choice to send the email, the subject is automatically filled and the content of the email is ready from the input of the user in the main page, so the email is ready to be sent and the order is ready to be put in.
