@@ -72,18 +72,19 @@ GitHub (Source code):https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/So
 
 * In the summary method, it is very similar to the order method discussed in the previous screenshot, it will take in a string called summary that has called the function getSummaryText(). After that I created an intent object and assigned the current activity that is calling the intent which is the main activity and the second argument is the activity class which I want to go to, the second argument calls the onCreate function that will open the respective layout of the second activity. Since I need to pass a string to the second activity, I used the **intent.putExtra()** and passed it the string which will be used to display the summary to the user in the called page. Finally I called the **startActivity()** and passed it the intent object which will open the summary page.
 
-![Main4](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/MainActivityJava4.png)
-
 * The getSummaryText() is simple, it is simply assembling the user input provided in the main page, which then will calculate the price and display it for the user in the page where it is needed, whether it is the order or the summary page.
+
+![Main4](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/MainActivityJava4.png)
 
 * I referenced all the elements that will be used to read user input, the edit text field, the checkboxes and the quantity text view. I assigned then to variable to be able to get their text or checked status (whether they are checked or not). The name contained the name string contains the value from the name text box, the quantity string contains the value from the quantity text view, and the price will be calculated along the way.
 
-* I initialized the ingredients string to contain an empty string. Using a series of if statements I check if the checkbox is checked or not through the following method **isChecked()** if it is not checked the price and ingredient won't show up in the summary. 
-
-![Main5](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/MainActivityJava5.png)
+* I initialized the ingredients string to contain an empty string. Using a series of if statements I check if the checkbox is checked or not through the following method **isChecked()** if it is not checked the price and ingredient won't show up in the summary.
 
 * If the checkbox is checked, I will get the text assigned to the checkbox, add a comma in case there is another ingredient will be chosen, increment the price variable with the price of the ingredient respective to the checkbox and add to the price summary that the following ingredient was added to the order with the price of that ingredient. 
 
 * Finally depending on which ingredients are checked, I will trim the ingredients string to remove the last space, then check if the last character is a comma (,) so that I can remove it using the substring method and replace it with full stop (.) to make the summary more presentable in the order summary. Also I have done the same price summary, I checked if the last string contains the (and) and using substring I removed the last and and replaced it with a full stop (.).
+
+![Main5](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/MainActivityJava5.png)
+
 
 ![Sum1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/SummaryActivityJava.png)
