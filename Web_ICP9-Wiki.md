@@ -70,7 +70,7 @@ GitHub (Source code):https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/So
  
 ![Main3](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/MainActivityJava3.png)
 
-* In the summary method, it is very similar to the order method discussed in the previous screenshot, it will take in a string called summary that has called the function getSummaryText(). After that I created an intent object and assigned the current activity that is calling the intent which is the main activity and the second argument is the activity class which I want to go to, the second argument calls the onCreate function that will open the respective layout of the second activity. Since I need to pass a string to the second activity, I used the **intent.putExtra()** and passed it the string which will be used to display the summary to the user in the called page. Finally I called the **startActivity()** and passed it the intent object which will open the summary page.
+* In the summary method, it is very similar to the order method discussed in the previous screenshot, it will take in a string called summary that has called the function getSummaryText(). After that I created an intent object and assigned the current activity that is calling the intent which is the main activity and the second argument is the activity class which I want to go to, the second argument calls the onCreate function that will open the respective layout of the second activity. Since I need to pass a string to the second activity, I used the **intent.putExtra()** and passed it a unique ID that will be referenced to retrieve the string assigned to it and the string which will be used to display the summary to the user in the called page. Finally I called the **startActivity()** and passed it the intent object which will open the summary page.
 
 * The getSummaryText() is simple, it is simply assembling the user input provided in the main page, which then will calculate the price and display it for the user in the page where it is needed, whether it is the order or the summary page.
 
@@ -86,5 +86,10 @@ GitHub (Source code):https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/So
 
 ![Main5](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/MainActivityJava5.png)
 
+* Finally at the end of the method, I build the summary string that is used for the order and the summary buttons in the main page, the string contains all the information and the price of the order and each ingredient that will be displayed for the user in the previous 2 pages discussed earlier.
 
 ![Sum1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/SummaryActivityJava.png)
+
+* Since I used the intent functionality which allows me to send strings to another activity, in the summary activity's onCreate function, I created an intent,  and using the **intent.getExtras().getString()** and giving it the unique key that I assigned to it in the previous page, I can retrieve the summary string and set the value of it to the summary text view that will be presented to the user.
+
+* I also added a goBack function that will be used to return to the previous intent when the user clicks on the go back to order button in the summary page.
