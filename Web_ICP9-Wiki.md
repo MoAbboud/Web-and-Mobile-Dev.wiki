@@ -54,12 +54,36 @@ GitHub (Source code):https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/So
 
 ![Main1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/MainActivityJava1.png)
 
+* I first created the prices for each ingredient, the pepperoni, peppers, cheese, and mushrooms, these will be used to set the final price after the user selects all the ingredients he/she wishes to add the pizza. Then I initialized the price variable that will be displayed once the order is complete. Then the strings to store the name, ingredients, and quantity. Then finally the price summary that will contain all the details, which is the name, ingredients and their price, quantity and the final price at the end. 
+
+* The onCreate method is only used to create the layout, I don't have any data that needs to be presented or calculated at the beginning of the page.
+
+* The next 2 methods are linked with the quantity buttons, one is to add and the other is subtract. Once the add button or (+) is clicked, the quantity variable will be incremented by 1 and set to the quantity text view that will be shown to the user. The subtract button or (-) works similarly as the add button, but instead of incrementing, I will be decrementing the quantity value also making sure that value never goes under 1 because it is pointless to use the app if the user will want to order 0 pizzas. At the end I will set the quantity value to the text view.
+
 ![Main2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/MainActivityJava2.png)
 
+* The order button will create a summary string that will call the getSummaryText() method. This method will be extensively discussed in the next screenshots. The summary string will contain the name, the order including the ingredients and quantity, and the price of each of ingredient and the pizza. This string will be used to display the summary of what the user selected before going to the order page where it will be displayed.
+
+* After that I want to create the intent and pass the data to the next page where it will be displayed for the user to review the information. I first create the intent object **intent**. Then using the built in functions **intent.setAction** I can give it the **Intent.Action_Send** which will instruct the button that when clicked to look for an email sending service of the user's choice to send the order. Next I used the **intent.putExtra()** built in method that will allow me to pass the email text (EXTRA_TEXT) and the email subject (EXTRA_SUBJECT) to the next intent to be displayed to the user and be used to set in an order. Finally I am setting the the type to text/plain.
+
+* At the end, I will check if the intent object will be null or not, after which I will call the **startActivity()** to call the intent and head over to the next activity where all the order information will be displayed.
+ 
 ![Main3](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/MainActivityJava3.png)
+
+* In the summary method, it is very similar to the order method discussed in the previous screenshot, it will take in a string called summary that has called the function getSummaryText(). After that I created an intent object and assigned the current activity that is calling the intent which is the main activity and the second argument is the activity class which I want to go to, the second argument calls the onCreate function that will open the respective layout of the second activity. Since I need to pass a string to the second activity, I used the **intent.putExtra()** and passed it the string which will be used to display the summary to the user in the called page. Finally I called the **startActivity()** and passed it the intent object which will open the summary page.
 
 ![Main4](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/MainActivityJava4.png)
 
+* The getSummaryText() is simple, it is simply assembling the user input provided in the main page, which then will calculate the price and display it for the user in the page where it is needed, whether it is the order or the summary page.
+
+* I referenced all the elements that will be used to read user input, the edit text field, the checkboxes and the quantity text view. I assigned then to variable to be able to get their text or checked status (whether they are checked or not). The name contained the name string contains the value from the name text box, the quantity string contains the value from the quantity text view, and the price will be calculated along the way.
+
+* I initialized the ingredients string to contain an empty string. Using a series of if statements I check if the checkbox is checked or not through the following method **isChecked()** if it is not checked the price and ingredient won't show up in the summary. 
+
 ![Main5](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/MainActivityJava5.png)
+
+* If the checkbox is checked, I will get the text assigned to the checkbox, add a comma in case there is another ingredient will be chosen, increment the price variable with the price of the ingredient respective to the checkbox and add to the price summary that the following ingredient was added to the order with the price of that ingredient. 
+
+* Finally depending on which ingredients are checked, I will trim the ingredients string to remove the last space, then check if the last character is a comma (,) so that I can remove it using the substring method and replace it with full stop (.) to make the summary more presentable in the order summary. Also I have done the same price summary, I checked if the last string contains the (and) and using substring I removed the last and and replaced it with a full stop (.).
 
 ![Sum1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/SummaryActivityJava.png)
