@@ -50,6 +50,8 @@ GitHub (Source code):https://github.com/MoAbboud/Web-and-Mobile-Dev/tree/main/So
 
 ![SummaryActivity](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/SummaryActivityXML.png)
 
+* For both XML's I did not type any code by hand, I used android studio's feature by dragging the elements from the palette section and dropping them in the canvas, then setting constraints to each and every element, then changing the text, after that I set the ID of the elements that will need to be referenced in the code where I will need to retrieve and store user input in string or int objects.
+
 ## Java:
 
 ![Main1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP9/MainActivityJava1.png)
