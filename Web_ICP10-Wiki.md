@@ -24,9 +24,9 @@ This week we covered the topics of multi threading in Java. Along with adapters 
 
 ## Code:
 
-### Java: 
+## Java: 
 
-#### To-Do Tasks 1-3:
+### To-Do Tasks 1-3:
 
 ![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP10/ToDosOneThroughThreePartOne.PNG?raw=true)
 
@@ -35,4 +35,13 @@ In the code snip above we are creating a URL object and using it to consume the 
 ![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP10/TodoPartOneThroughThreePartTwo.PNG?raw=true)
 
 In this code snip we are taking our JsonResponse string and creating a new JSONObject from it. After that we are creating a Json array of features, a field in the earthquake response we got back. From here we are iterating through the array and creating a list of earthquake objects from it. The earthquake object has fields that each instance in the feature array contains. Such as time, place, magnitude of earthquake. After creating a list of earthquakes we return it.
+
+### To-Do Task 4:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP10/TodoFour.PNG?raw=true)
+
+
+
+
+
 
