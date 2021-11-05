@@ -5,19 +5,19 @@
 ## ICP Group 5
 
 ```
-Name:Caleb German
+Name: Caleb German
 Email:cvgq6b@mail.umkc.edu
-ICP Report:https://github.com/MoAbboud/Web-and-Mobile-Dev/wiki/Web_ICP10-Wiki/_edit
+ICP Report:https://github.com/MoAbboud/Web-and-Mobile-Dev/wiki/Web_ICP10-Wiki
 ICP Video:
 GitHub (Sourcecode):https://github.com/UMKC-APL-WebMobileProgramming/ICP10-canismajor88/tree/main/Source/ICP-10/EarthquakeApp
 ```
 ```
 Partner:
-Name:Mohamad Abboud
+Name: Mohamad Abboud
 Email:maadz9@umkc.edu
 ICP Report:https://github.com/MoAbboud/Web-and-Mobile-Dev/wiki/Web_ICP10-Wiki
 ICP Video:
-GitHub (Sourcecode):https://github.com/UMKC-APL-WebMobileProgramming/ICP10-MoAbboud
+GitHub (Sourcecode): https://github.com/UMKC-APL-WebMobileProgramming/ICP10-MoAbboud
 ```
 ## Abstract:
 
