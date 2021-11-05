@@ -1,8 +1,6 @@
 # ICP 10 Wiki
 
 ## Preface:
-## ICP Group 5
-
 ## ICPMobile10
 ## ICP Group 5
 
