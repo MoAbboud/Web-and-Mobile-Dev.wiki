@@ -20,11 +20,14 @@ GitHub (Sourcecode):
 ```
 ## Abstract:
 
-This week we covered the topics of multi threading in Java. Along with adapters for updating the information on the UI and how to consume APIs with javas HTTP client. Something we found challenging was reading and parsing the Json, but after we leaned how to do that the rest of the ICP was easy.
+This week we covered the topics of multi threading in Java. Along with adapters for updating the information on the UI and how to consume APIs with Java's HTTP client. Something we found challenging was reading and parsing the Json, but after we leaned how to do that the rest of the ICP was easy.
 
 ## Code:
 
 ### Java: 
 
-#### To-Do Tasks 1-4:
+#### To-Do Tasks 1-3:
 
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP10/ToDosOneThroughThreePartOne.PNG?raw=true)
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP10/TodoPartOneThroughThreePartTwo.PNG?raw=true)
