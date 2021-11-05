@@ -40,8 +40,13 @@ In this code snip we are taking our JsonResponse string and creating a new JSONO
 
 ![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP10/TodoFour.PNG?raw=true)
 
+In this To-Do we are using an implicit intent to use whatever the preference is for a web browser on the android device we are using. If no default preference is selected for that user then a pop up will occur and ask the user how they want to open this URL. The URL that is being passed into this intent is the one that is tied to that earthquake that user clicks on in our main activity. At this URL the user can see more information about the earthquake displayed in our list.
 
+### To-Do task 5:
 
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP10/TodoFive.PNG?raw=true)
+
+Lastly we need to put this line of code in our android manifest file grand permission for our app to use the internet. If we don't have this line here our app will not function properly.
 
 
 
