@@ -47,7 +47,7 @@ In this To-Do, we are using an implicit intent to use whatever the preference is
 
 ![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP10/TodoFive.PNG?raw=true)
 
-Lastly, we need to put this line of code in our android manifest file grand permission for our app to use the internet. If we don't have this line here our app will not function properly.
+Lastly, we need to put this line of code in our android manifest file grant permission for our app to use the internet. If we don't have this line here our app will not function properly.
 
 ## Output:
 
