@@ -8,7 +8,7 @@
 Name: Caleb German
 Email:cvgq6b@mail.umkc.edu
 ICP Report:https://github.com/MoAbboud/Web-and-Mobile-Dev/wiki/Web_ICP10-Wiki
-ICP Video:
+ICP Video:https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f26bf770-aae9-4540-8115-add9018640a8
 GitHub (Sourcecode):https://github.com/UMKC-APL-WebMobileProgramming/ICP10-canismajor88/tree/main/Source/ICP-10/EarthquakeApp
 ```
 ```
@@ -16,7 +16,7 @@ Partner:
 Name: Mohamad Abboud
 Email:maadz9@umkc.edu
 ICP Report:https://github.com/MoAbboud/Web-and-Mobile-Dev/wiki/Web_ICP10-Wiki
-ICP Video:
+ICP Video:https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=f26bf770-aae9-4540-8115-add9018640a8
 GitHub (Sourcecode): https://github.com/UMKC-APL-WebMobileProgramming/ICP10-MoAbboud
 ```
 ## Abstract:
