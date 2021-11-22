@@ -52,3 +52,31 @@ Confirmation that all the above steps have been completed.
 ![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/BuildGradle2.2.png?raw=true)
 
 Here are the relevant dependencies to get Firebase to work in the build.gradle.
+
+## Image of test user in database:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/FirebaseConsole6Auth.png?raw=true)
+
+## Code for the view:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/AddedDeleteAndSignOutButton.png?raw=true)
+
+This is the code for the delete-profile and sign-out buttons we added. 
+
+
+## Task One for ICP:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/Task1SignOutAddedAuth.png?raw=true)
+
+Added code to allow for authentication using Firebase.
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/Task1SignOut.png?raw=true)
+
+This is the code for signing out. In this code, I use the "auth" variable declared in the section above to sign me out. Then I grab the current user. If the current user is null then I successfully signed out. After that, I navigate back to the home screen.
+
+## Task Two for ICP:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/Task2Delete.png?raw=true)
+
+This is the method we wrote for deleting a user. The delete btn calls this method where we grab the current user and if the current user is not null we delete them.
+
