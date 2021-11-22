@@ -1,8 +1,8 @@
 # ICP 12 Report
 
 ## Preface:
-## ICPMobile12
-## ICP Group 5
+
+### ICP Group 5
 
 ```
 Name: Caleb German
@@ -19,6 +19,9 @@ ICP Report: https://github.com/MoAbboud/Web-and-Mobile-Dev/wiki/Web_ICP12-Wiki
 ICP Video: 
 GitHub (Sourcecode): 
 ```
+
+## ICPMobile12
+
 ## Abstract:
 
 I want to mention that the source code project wouldn't run with my JDK and Gradle settings, so I had to copy all the classes and layouts from the project folder provided to a new project that uses the latest JDK and Gradle settings. Figuring out how to do this took the majority of the time on this ICP instead of coding the relevant material. _**Please update the existing projects so that this can be avoided for future projects.**_
