@@ -70,6 +70,9 @@ Here are the relevant dependencies to get Firebase to work in the build.gradle.
 
 This is the code for the delete-profile and sign-out buttons we added. 
 
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/OutputOne.PNG?raw=true)
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/outputTwo.PNG?raw=true)
 
 ## Task One for ICP:
 
