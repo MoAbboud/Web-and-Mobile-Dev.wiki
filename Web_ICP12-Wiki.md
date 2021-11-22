@@ -43,6 +43,8 @@ Here is where I'm registering our firebase app for this ICP.
 
 ![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/FirebaseJSONAdded.png?raw=true)
 
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/FirebaseConsole5.png?raw=true)
+
 I downloaded the Firebase json from the Firebase website and added it to the project in order to get our app to use Firebase.
 
 ![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/FirebaseConsole4.png?raw=true)
@@ -54,6 +56,8 @@ Confirmation that all the above steps have been completed.
 Here are the relevant dependencies to get Firebase to work in the build.gradle.
 
 ## Image of test user in database:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/FirebaseConsole6RealTimeDB.png?raw=true)
 
 ![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/FirebaseConsole6Auth.png?raw=true)
 
