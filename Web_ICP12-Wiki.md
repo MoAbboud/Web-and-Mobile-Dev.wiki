@@ -88,5 +88,5 @@ This is the code for signing out. In this code, I use the "auth" variable declar
 
 ![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/Task2Delete.png?raw=true)
 
-This is the method we wrote for deleting a user. The delete btn calls this method where we grab the current user and if the current user is not null we delete them.
+This is the method we wrote for deleting a user. The delete btn calls this method where we grab the current user and if the current user is not null we delete them. The add on complete listener is a function that will call the onComplete method when the user is deleted meaning that the delete was successful.
 
