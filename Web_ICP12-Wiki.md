@@ -8,7 +8,8 @@
 Name: Caleb German
 Email:cvgq6b@mail.umkc.edu
 ICP Report: https://github.com/MoAbboud/Web-and-Mobile-Dev/wiki/Web_ICP12-Wiki
-ICP Video: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ea6b8368-ccd3-4ba8-8ee4-ade8015f507e
+ICP Task One Video: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ea6b8368-ccd3-4ba8-8ee4-ade8015f507e
+ICP Task Two Video: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=3d8e7c9f-7c26-4cc6-9089-adef00366ba9
 GitHub (Sourcecode):https://github.com/UMKC-APL-WebMobileProgramming/ICP12-canismajor88/tree/main/sourcecode/FirebaseApp
 ```
 ```
@@ -16,7 +17,7 @@ Partner:
 Name: Mohamad Abboud
 Email:maadz9@umkc.edu
 ICP Report: https://github.com/MoAbboud/Web-and-Mobile-Dev/wiki/Web_ICP12-Wiki
-ICP Video: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ea6b8368-ccd3-4ba8-8ee4-ade8015f507e
+ICP Task Two Video: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ea6b8368-ccd3-4ba8-8ee4-ade8015f507e
 GitHub (Sourcecode): 
 ```
 
@@ -99,3 +100,20 @@ This is where we added the code to display the User ID. We learned how to access
 ![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/SQLTwo.PNG?raw=true)
 
 Here is our update and delete methods. We are using the user ID to do the updating and deleting. We are using get parent here to grab the specific child that triggered the update or delete event.
+
+## Output Task two:
+
+### Edit:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/OutputEditOne.PNG?raw=true)
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/UpdateOutputTwo.PNG?raw=true)
+
+### Delete:
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/DeleteOutput.PNG?raw=true)
+
+
+
+
+
