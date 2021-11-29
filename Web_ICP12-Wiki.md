@@ -74,7 +74,7 @@ This is the code for the delete-profile and sign-out buttons we added.
 
 ![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/outputTwo.PNG?raw=true)
 
-## Task One for ICP:
+## ICP task one part one :
 
 ![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/Task1SignOutAddedAuth.png?raw=true)
 
@@ -84,9 +84,18 @@ Added code to allow for authentication using Firebase.
 
 This is the code for signing out. In this code, I use the "auth" variable declared in the section above to sign me out. Then I grab the current user. If the current user is null then I successfully signed out. After that, I navigate back to the home screen.
 
-## Task Two for ICP:
+## ICP task one part two:
 
 ![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/Task2Delete.png?raw=true)
 
 This is the method we wrote for deleting a user. The delete btn calls this method where we grab the current user and if the current user is not null we delete them. The add on complete listener is a function that will call the onComplete method when the user is deleted meaning that the delete was successful.
 
+## ICP Task two SQL-Light
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/SQLCodeOne.PNG?raw=true)
+
+This is where we added the code to display the User ID. We learned how to access specific column information for each user and display it.
+
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/IPC12/SQLTwo.PNG?raw=true)
+
+Here is our update and delete methods. We are using the user ID to do the updating and deleting. We are using get parent here to grab the specific child that triggered the update or delete event.
