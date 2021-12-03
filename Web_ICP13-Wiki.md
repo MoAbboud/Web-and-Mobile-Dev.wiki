@@ -52,7 +52,7 @@ Here we are setting up our text to speech and giving it the dialect of US local.
 
 ### StartVoiceInput Method
 
-https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP13/StartVoiceInput.PNG?raw=true
+![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP13/StartVoiceInput.PNG?raw=true)
 
 In this method, we are setting up our speech to text. We used the example slides to help us do so and configure the setting on our speech to text.
 
