@@ -7,18 +7,17 @@
 ```
 Name: Caleb German
 Email:cvgq6b@mail.umkc.edu
-ICP Report: https://github.com/MoAbboud/Web-and-Mobile-Dev/wiki/Web_ICP12-Wiki
-ICP Task One Video: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ea6b8368-ccd3-4ba8-8ee4-ade8015f507e
-ICP Task Two Video: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=3d8e7c9f-7c26-4cc6-9089-adef00366ba9
+ICP Report: https://github.com/MoAbboud/Web-and-Mobile-Dev/wiki/Web_ICP13-Wiki
+ICP Video: https://youtu.be/bp9sAtJSy9w
 GitHub (Sourcecode):https://github.com/UMKC-APL-WebMobileProgramming/ICP12-canismajor88/tree/main/sourcecode/FirebaseApp
 ```
 ```
 Partner:
 Name: Mohamad Abboud
 Email:maadz9@umkc.edu
-ICP Report: https://github.com/MoAbboud/Web-and-Mobile-Dev/wiki/Web_ICP12-Wiki
-ICP Task Two Video: https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=ea6b8368-ccd3-4ba8-8ee4-ade8015f507e
-GitHub (Sourcecode): 
+ICP Report: https://github.com/MoAbboud/Web-and-Mobile-Dev/wiki/Web_ICP13-Wiki
+ICP Video: https://youtu.be/bp9sAtJSy9w
+GitHub (Sourcecode): https://github.com/UMKC-APL-WebMobileProgramming/ICP13-MoAbboud 
 ```
 
 ## ICPMobile12
