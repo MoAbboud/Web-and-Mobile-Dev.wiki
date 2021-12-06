@@ -67,4 +67,8 @@ In this method, we are getting speech input from the user and handling it. Depen
 
 ![App1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP13/App1.jpg)
 
+Any input received by the user is printed on the main page of the user interface to serve as a log for the user.
+
 ![App2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP13/App2.jpg)
+
+When the mic button is clicked the user is greeted with a "Hello!" in the voice prompt.
