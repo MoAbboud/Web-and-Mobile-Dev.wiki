@@ -62,3 +62,9 @@ In this method, we are setting up our speech to text. We used the example slides
 ![](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP13/OnActTwo.PNG?raw=true)
 
 In this method, we are getting speech input from the user and handling it. Depending on the prompt the user says we will take different actions that were required in the ICP. Doing this part of the ICP gave us a better understanding of how all these systems work together.
+
+# User Interface
+
+![App1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP13/App1.jpg)
+
+![App2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP13/App2.jpg)
