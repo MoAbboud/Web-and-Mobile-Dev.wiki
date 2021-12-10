@@ -94,4 +94,4 @@ Compared to the others, this project was not the most difficult but was still re
 
 
 
-## This was our final ICP for this semester, I want to thank the instructor and the TA for our journey from the start of the semester, it was extremely beneficial and we enjoyed completing each and every ICP.
+### This was our final ICP for this semester, We want to thank the instructor and the TA for our journey from the start of the semester, it was extremely beneficial and we enjoyed completing each and every ICP.
