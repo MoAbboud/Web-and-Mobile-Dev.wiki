@@ -66,16 +66,32 @@ Compared to the others, this project was not the most difficult but was still re
 
 * After the user selects the desired date they want to add an event to they can simply click the add event button and they will redirected to the calendar app where they can add a custom event with the date they chose in the calendar view.
 
-# Build APK:
+# Generate APK:
+
+* For generating the APK, I followed the exact same steps that were presented in the presentation. 
 
 ![Apk1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP14/New%20Key%20Store%201.png)
 
+* After clicking in the menu on Build -> Generate Signed Build/APK -> then creating a new key store, this page will show up where we filled out with the password and certificate.
+
 ![Apk2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP14/New%20Key%20Store%202.png)
+
+* Once completed and clicking on "OK" the key store password and alias are set.
 
 ![Apk3](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP14/New%20Key%20Store%203.png)
 
+* Clicked on the release build variant.
+
 ![Apk4](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP14/New%20Key%20Store%204.png)
+
+* APK generated successfully.
 
 ![Apk5](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP14/New%20Key%20Store%205.png)
 
 ![Apk6](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP14/New%20Key%20Store%206.png)
+
+* The .jks file is found in the app also the release folder that contains the app-release.apk with the output-metadata.json.
+
+
+
+## This was our final ICP for this semester, I want to thank the instructor and the TA for our journey from the start of the semester, it was extremely beneficial and we enjoyed completing each and every ICP.
