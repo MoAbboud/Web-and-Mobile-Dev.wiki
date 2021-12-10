@@ -56,9 +56,15 @@ Compared to the others, this project was not the most difficult but was still re
 
 ![cal1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP14/Calendar1.jpg)
 
+* In the mobile app, the calendar view and add event button is displayed.
+
 ![cal2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP14/Calendar2.jpg)
 
+* When the user clicks on any date, at the bottom of the calendar view a label will be displayed showing the selected date.
+
 ![cal3](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP14/Calendar3.jpg)
+
+* After the user selects the desired date they want to add an event to they can simply click the add event button and they will redirected to the calendar app where they can add a custom event with the date they chose in the calendar view.
 
 # Build APK:
 
