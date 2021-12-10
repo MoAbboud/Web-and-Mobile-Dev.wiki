@@ -32,13 +32,25 @@ Compared to the others, this project was not the most difficult but was still re
 
 ![main1](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP14/Main1.png)
 
+* We first started the ICP by creating a couple of global variables for the calendar view, and date view text view, add event button, then the year, month and day integers.
+
+* In the onCreate method I initialized the calendarView, dateView, and addEvent button using the findViewById(R.id.(elementID)).
+
 ![main2](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP14/Main2.png)
 
+* Since one of the requirement needed the user's choice of date to be displayed on the user interface, we added a setOnDateChangeListener to the calendarView which will trigger every time the user selects a new date to view. Inside the listener, the onSelectedDayChange method is found which takes the calendarView, year, month, and day as parameters. Using these parameters, I assigned the global values of year, month, and day the values that are assigned to the parameters of the onSelectedDayChange method. I created a date string which will build the text for the user interface and then I assigned it to the dateView text view.
+
+* Next I added the addEvent button listener which once clicked on will reference the insert() method that was provided in the use case.
+
 ![main3](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP14/Main3.png)
+
+* I modified the insert() method slightly from the use case. After calling the calendar.getInstance() call, I set the cal year, month, and day using the global variables that will allow the date of the event to be changed depending on the user's selected date.
 
 # Layout:
 
 ![layout](https://github.com/MoAbboud/Web-and-Mobile-Dev/blob/main/Documentation/ICP14/layout1.png)
+
+* We used the notification use case to build the calendar application, and left the notification app ui elements and just added the calendar view, displayDate text view and addEvent button.
 
 # Mobile App:
 
